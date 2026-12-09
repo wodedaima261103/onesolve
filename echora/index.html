@@ -19,7 +19,7 @@ body{
   padding:0 0 calc(48px + env(safe-area-inset-bottom));
   max-width:1100px; margin:0 auto;
 }
-/* 顶部导航：完美适配手机端，左右两端对齐，绝不错位 */
+/* Top nav: aligned to both edges, no drift on small screens */
 nav{
   display:flex; align-items:center; justify-content:space-between;
   padding:16px 20px; border-bottom:1px solid var(--line); margin-bottom:24px;
@@ -54,7 +54,7 @@ html[data-lang="zh"] .lang button[data-lang="zh"]{ background:var(--primary); co
 .section-title h2{font-size:24px; color:var(--primary-dark); margin-bottom:8px;}
 .section-title p{font-size:14.5px; color:var(--muted);}
 
-/* 定价模块 */
+/* Pricing block */
 .pricing{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:24px; padding:0 20px; max-width:960px; margin:0 auto;}
 .price-card{border:1px solid var(--line); border-radius:16px; padding:30px 24px; text-align:center; background:#fff;}
 .price-card.hi{border:2px solid var(--primary); position:relative;}
@@ -160,7 +160,7 @@ footer .copy{flex:1 1 100%; text-align:center; margin-top:6px; opacity:.7;}
 .os-extra .os-related a{padding:8px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--primary-dark);font-size:14px;}
 </style>
 </head>
-<body data-title-en="Echora — Time Brings Back What Matters" data-title-zh="Echora — 让过去的你，回来问你">
+<body data-title-en="Echora — Time Brings Back What Matters">
 
 <a class="os-skip" href="#main">Skip to content</a>
 <nav>
@@ -168,179 +168,143 @@ footer .copy{flex:1 1 100%; text-align:center; margin-top:6px; opacity:.7;}
     <svg viewBox="0 0 100 100"><rect width="100" height="100" rx="20" fill="#0E9A93"/><circle cx="50" cy="50" r="35" fill="none" stroke="#F7F7F5" stroke-width="8"/><rect x="46" y="15" width="8" height="10" rx="2" fill="#F7F7F5"/><circle cx="70" cy="30" r="6" fill="#E0362C"/><circle cx="38" cy="45" r="6" fill="#F7F7F5"/><circle cx="62" cy="45" r="6" fill="#F7F7F5"/><path d="M 32 62 Q 50 78 68 62" fill="none" stroke="#F7F7F5" stroke-width="7" stroke-linecap="round"/></svg>
     <span>Echora</span>
   </a>
-  <div class="lang">
-    <button type="button" data-lang="en" aria-pressed="true">EN</button>
-    <button type="button" data-lang="zh" aria-pressed="false">中文</button>
-  </div>
 </nav>
 <main id="main">
 
 <header class="header">
   <h1>Echora — Time brings back what matters.</h1>
   <p class="tagline en">Time brings back what matters.</p>
-  <p class="tagline zh">让过去的你，回来问你</p>
+  
   <p class="en">A local-first memory keeper. Write it down once, and it comes back to you — on the day you chose, with a small ritual of its own.</p>
-  <p class="zh">一款「本地优先」的记忆应用。写下一次，它会在你选定的那天回来找你，带着一场属于它自己的小仪式。</p>
+  
   <div class="meta">
-    <span class="en">No account</span><span class="zh">无账号</span>
-    <span class="en">No ads</span><span class="zh">无广告</span>
-    <span class="en">Data stays on your device</span><span class="zh">数据留在本机</span>
+    <span class="en">No account</span>
+    <span class="en">No ads</span>
+    <span class="en">Data stays on your device</span>
   </div>
 <p class="os-short">A local-first memory keeper: write once, and it returns on the day you chose, with its own arrival ritual.</p>
 </header>
 
 <div class="section-title">
   <h2 class="en">Three kinds of time</h2>
-  <h2 class="zh">三种时间，三种回看方式</h2>
+  
   <p class="en">How something comes back is decided by what kind of thing it is.</p>
-  <p class="zh">该什么时候回来，由这件事本身决定。</p>
+  
 </div>
 
 <div class="container">
   <article class="card">
     <span class="en-name">Cherish</span>
     <h2 class="en">Worth remembering</h2>
-    <h2 class="zh">应该记住的</h2>
+    
     <p class="en">A line, a photo, a voice letter. It arrives on the day you set, so you meet it again.</p>
-    <p class="zh">一句话、一张照片、一段录音。在你定下的那天送达，让你重新遇见它。</p>
-    <div class="rel"><span class="en">Relationship with time: it <strong>comes to you</strong></span><span class="zh">与时间的关系：它 <strong>主动来</strong> 找你</span></div>
+    
+    <div class="rel"><span class="en">Relationship with time: it <strong>comes to you</strong></span></div>
   </article>
   <article class="card">
     <span class="en-name">Nourish</span>
     <h2 class="en">Worth living again</h2>
-    <h2 class="zh">值得反复过的</h2>
+    
     <p class="en">Give it a rhythm — every 7 days, every 30, or any scale you like. It comes back on its own.</p>
-    <p class="zh">给它一个周期——每 7 天、每 30 天，或你想要的任何刻度。它会按周期重逢。</p>
-    <div class="rel"><span class="en">Relationship with time: you two meet <strong>on a cycle</strong></span><span class="zh">与时间的关系：你们 <strong>周期性</strong> 见面</span></div>
+    
+    <div class="rel"><span class="en">Relationship with time: you two meet <strong>on a cycle</strong></span></div>
   </article>
   <article class="card">
     <span class="en-name">Await</span>
     <h2 class="en">Longed for</h2>
-    <h2 class="zh">特别期盼的</h2>
+    
     <p class="en">A birthday, an anniversary, a show. When the countdown hits zero, the story is handed to you.</p>
-    <p class="zh">生日、周年、那场还没看的演出。倒数日归零那天，它才把故事交给你。</p>
-    <div class="rel"><span class="en">Relationship with time: you <strong>walk toward it</strong></span><span class="zh">与时间的关系：你 <strong>朝它走</strong> 过去</span></div>
+    
+    <div class="rel"><span class="en">Relationship with time: you <strong>walk toward it</strong></span></div>
   </article>
 </div>
 
 <div class="section-title">
   <h2 class="en">What makes it feel different</h2>
-  <h2 class="zh">让它不一样的几件事</h2>
+  
 </div>
 
 <div class="container">
   <article class="card">
     <h2 class="en">An arrival ritual</h2>
-    <h2 class="zh">抵达仪式</h2>
+    
     <p class="en">Full-screen light, motion and a line written for this one moment. Four levels of ceremony intensity, from a quiet check-in to a full celebration.</p>
-    <p class="zh">全屏的光、动效，和一句为这一刻写下的话。四种隆重程度，从安静的确认到盛大的庆祝。</p>
+    
   </article>
   <article class="card">
     <h2 class="en">Widgets on Home Screen</h2>
-    <h2 class="zh">桌面小组件</h2>
+    
     <p class="en">Keep what matters close. Add a widget to see your next arrival, countdown, or a piece of your past right on your Home Screen.</p>
-    <p class="zh">把重要的东西放在手边。添加小组件，无需打开 App 就能看到下一次抵达和往昔回忆。</p>
+    
   </article>
   <article class="card">
     <h2 class="en">Private by design</h2>
-    <h2 class="zh">隐私优先</h2>
+    
     <p class="en">No account, no ads, no analytics. Your entries, photos and voice letters never leave your device. And you can erase everything Echora stores, on one tap, from Settings.</p>
-    <p class="zh">无账号、无广告、无统计分析。你的条目、照片与语音信不会离开你的设备。而 Echora 存在本机的一切，都能在「设置」里一键删除。</p>
+    
   </article>
 </div>
 
 <div class="section-title" style="margin-top:80px;">
   <h2 class="en">Pricing</h2>
-  <h2 class="zh">定价方案</h2>
+  
   <p class="en">Three ways to go Pro. Monthly and yearly include a 7-day free trial — cancel anytime.</p>
-  <p class="zh">三种升级方式。月付与年付均含 7 天免费试用，随时可取消。</p>
+  
 </div>
 
 <div class="pricing">
   <div class="price-card">
-    <div class="title"><span class="en">Monthly</span><span class="zh">月付</span></div>
+    <div class="title"><span class="en">Monthly</span></div>
     <div class="price">$3.99<span>/mo</span></div>
     <ul>
-      <li><span class="en">Unlimited memories</span><span class="zh">无限记忆</span></li>
-      <li><span class="en">All Pro features</span><span class="zh">全部专业功能</span></li>
-      <li><span class="en">Cancel anytime</span><span class="zh">随时取消</span></li>
-      <li><strong><span class="en">7-day free trial</span><span class="zh">7 天免费试用</span></strong></li>
+      <li><span class="en">Unlimited memories</span></li>
+      <li><span class="en">All Pro features</span></li>
+      <li><span class="en">Cancel anytime</span></li>
+      <li><strong><span class="en">7-day free trial</span></strong></li>
     </ul>
-    <button class="btn primary"><span class="en">Start Free Trial</span><span class="zh">开始免费试用</span></button>
+    <button class="btn primary"><span class="en">Start Free Trial</span></button>
   </div>
   <div class="price-card hi">
-    <div class="badge"><span class="en">Best Value</span><span class="zh">最划算</span></div>
-    <div class="title"><span class="en">Yearly</span><span class="zh">年付</span></div>
+    <div class="badge"><span class="en">Best Value</span></div>
+    <div class="title"><span class="en">Yearly</span></div>
     <div class="price">$19.99<span>/yr</span></div>
     <ul>
-      <li><span class="en">Unlimited memories</span><span class="zh">无限记忆</span></li>
-      <li><span class="en">Monthly &amp; yearly trends</span><span class="zh">月度与年度趋势</span></li>
-      <li><span class="en">PDF report export</span><span class="zh">PDF 报告导出</span></li>
-      <li><span class="en">Advanced icon styles</span><span class="zh">高级图标样式</span></li>
-      <li><strong><span class="en">7-day free trial</span><span class="zh">7 天免费试用</span></strong></li>
+      <li><span class="en">Unlimited memories</span></li>
+      <li><span class="en">Monthly &amp; yearly trends</span></li>
+      <li><span class="en">PDF report export</span></li>
+      <li><span class="en">Advanced icon styles</span></li>
+      <li><strong><span class="en">7-day free trial</span></strong></li>
     </ul>
-    <button class="btn primary"><span class="en">Start Free Trial</span><span class="zh">开始免费试用</span></button>
+    <button class="btn primary"><span class="en">Start Free Trial</span></button>
   </div>
   <div class="price-card">
-    <div class="title"><span class="en">Lifetime</span><span class="zh">买断</span></div>
+    <div class="title"><span class="en">Lifetime</span></div>
     <div class="price">$49.99<span>/once</span></div>
     <ul>
-      <li><span class="en">All Pro features</span><span class="zh">全部专业功能</span></li>
-      <li><span class="en">One-time purchase</span><span class="zh">一次性买断</span></li>
-      <li><span class="en">No subscription</span><span class="zh">无需订阅</span></li>
-      <li><span class="en">Forever yours</span><span class="zh">永久拥有</span></li>
+      <li><span class="en">All Pro features</span></li>
+      <li><span class="en">One-time purchase</span></li>
+      <li><span class="en">No subscription</span></li>
+      <li><span class="en">Forever yours</span></li>
     </ul>
-    <button class="btn"><span class="en">Buy Once</span><span class="zh">一次买断</span></button>
+    <button class="btn"><span class="en">Buy Once</span></button>
   </div>
 </div>
 
 <div class="download">
   <span class="btn primary en" style="display:inline-block; width:auto; padding:12px 32px;">In App Store review</span>
-  <span class="btn primary zh" style="display:inline-block; width:auto; padding:12px 32px;">即将上架 App Store</span>
+  
 </div>
 
 </main>
 <footer>
-  <a href="privacy.html" class="en">Privacy Policy</a><a href="privacy.html" class="zh">隐私政策</a>
-  <a href="terms.html" class="en">Terms of Service</a><a href="terms.html" class="zh">使用条款</a>
-  <a href="support.html" class="en">Support</a><a href="support.html" class="zh">支持与联系</a>
+  <a href="privacy.html" class="en">Privacy Policy</a>
+  <a href="terms.html" class="en">Terms of Service</a>
+  <a href="support.html" class="en">Support</a>
   <span class="copy en">© 2026 Echora</span>
-  <span class="copy zh">© 2026 Echora</span>
+  
 </footer>
 
-<script>
-(function () {
-  var KEY = 'echora_lang';
-  function setLang(lang) {
-    document.documentElement.setAttribute('data-lang', lang);
-    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
-    var b = document.body;
-    document.title = lang === 'zh' ? (b.dataset.titleZh || document.title) : (b.dataset.titleEn || document.title);
-    var btns = document.querySelectorAll('.lang button');
-    for (var i = 0; i < btns.length; i++) {
-      btns[i].setAttribute('aria-pressed', btns[i].dataset.lang === lang ? 'true' : 'false');
-    }
-    try { localStorage.setItem(KEY, lang); } catch (e) {}
-  }
-  function init() {
-    var saved = null;
-    try { saved = localStorage.getItem(KEY); } catch (e) {}
-    if (!saved) {
-      saved = ((navigator.language || '').toLowerCase().indexOf('zh') === 0) ? 'zh' : 'en';
-    }
-    setLang(saved);
-    var btns = document.querySelectorAll('.lang button');
-    for (var i = 0; i < btns.length; i++) {
-      btns[i].addEventListener('click', function () { setLang(this.dataset.lang); });
-    }
-  }
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init);
-  } else {
-    init();
-  }
-})();
-</script>
+
 <section class="os-extra" aria-label="OneSolve product details">
   <h2 id="download">Download</h2>
   <p><a class="os-btn" href="mailto:onesolve@foxmail.com?subject=Launch%20notice%3A%20Echora">Email me at launch</a> <span class="os-note">Now in App Store review. Send us your email and we will write once, on launch day.</span></p>
