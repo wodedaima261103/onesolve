@@ -4,20 +4,20 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>US Paycheck — Take-Home Pay for All 50 States</title>
-<meta name="description" content="Estimate take-home pay for all 50 US states. Federal, state, FICA, Medicare, local city tax, 401(k), HSA and SALT — calculated on your iPhone.">
+<meta name="description" content="Estimate take-home pay for all 50 US states with federal income tax, state income tax, FICA, Medicare, local city tax, pre-tax deductions and itemized SALT deduction calculations.">
 <link rel="canonical" href="https://wodedaima261103.github.io/onesolve/us-paycheck/">
 <meta name="theme-color" content="#00A898">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="OneSolve Studio">
 <meta property="og:title" content="US Paycheck — Take-Home Pay for All 50 States">
-<meta property="og:description" content="Estimate take-home pay for all 50 US states. Federal, state, FICA, Medicare, local city tax, 401(k), HSA and SALT — calculated on your iPhone.">
+<meta property="og:description" content="Estimate take-home pay for all 50 US states with federal income tax, state income tax, FICA, Medicare, local city tax, pre-tax deductions and itemized SALT deduction calculations.">
 <meta property="og:url" content="https://wodedaima261103.github.io/onesolve/us-paycheck/">
 <meta property="og:image" content="https://wodedaima261103.github.io/onesolve/assets/og/us-paycheck.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="US Paycheck — Take-Home Pay for All 50 States">
-<meta name="twitter:description" content="Estimate take-home pay for all 50 US states. Federal, state, FICA, Medicare, local city tax, 401(k), HSA and SALT — calculated on your iPhone.">
+<meta name="twitter:description" content="Estimate take-home pay for all 50 US states with federal income tax, state income tax, FICA, Medicare, local city tax, pre-tax deductions and itemized SALT deduction calculations.">
 <meta name="twitter:image" content="https://wodedaima261103.github.io/onesolve/assets/og/us-paycheck.png">
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
@@ -33,7 +33,7 @@
   "@context": "https://schema.org",
   "@type": "MobileApplication",
   "name": "US Paycheck",
-  "description": "Estimate take-home pay for all 50 states with federal, state, FICA, Medicare and local city tax — on-device. US Paycheck estimates what actually lands in your bank account after federal income tax, state tax, FICA, Medicare, 401(k), HSA and SALT withholding.",
+  "description": "Estimate take-home pay for all 50 states with federal income tax, state income tax, FICA, Medicare, local city tax, pre-tax deductions and itemized SALT deduction calculations — on-device.",
   "operatingSystem": "iOS",
   "applicationCategory": "FinanceApplication",
   "url": "https://wodedaima261103.github.io/onesolve/us-paycheck/",
@@ -74,7 +74,7 @@
     <img src="../assets/icons/onesolve.png" width="36" height="36" alt="OneSolve Studio logo">
     <span class="brand-name">OneSolve<span>Studio</span></span>
   </a>
-  <nav class="site-nav" aria-label="Primary"><a href="../rocksort/">RockSort</a><a href="../seeora/">Seeora</a><a href="../us-paycheck/" aria-current="page">US Paycheck</a><a href="../jotlet/">Jotlet</a><a href="../echora/">Echora</a><a href="../media-kit/">Media Kit</a><a href="../about/">About</a><a href="../contact/">Contact</a></nav>
+  <nav class="site-nav" aria-label="Primary"><a href="../rocksort/">RockSort</a><a href="../seeora/">Seeora</a><a href="../us-paycheck/" aria-current="page">US Paycheck</a><a href="../blog/">Blog</a><a href="../jotlet/">Jotlet</a><a href="../echora/">Echora</a><a href="../media-kit/">Media Kit</a><a href="../about/">About</a><a href="../contact/">Contact</a></nav>
 </header>
 <main id="main">
   <section class="hero">
@@ -100,7 +100,14 @@
 
   <section class="section" aria-labelledby="what-title">
     <h2 id="what-title">What it does</h2>
-    <div class="prose"><p>US Paycheck estimates what actually lands in your bank account after federal income tax, state tax, FICA, Medicare, 401(k), HSA and SALT withholding.</p><p>Enter gross pay, choose a pay frequency, and select your state — or type a ZIP code to detect the taxing city.</p><p>The math runs entirely on your iPhone, with no account, no server and no analytics.</p><p>It supports hourly, daily, weekly, biweekly, semi-monthly, monthly and annual pay, and each supported tax year can be switched on the home screen.</p><p>Every rate traces to a primary source, including IRS Rev. Proc. 2025-32 and the 2026 SSA wage base announcement.</p></div>
+    <div class="prose"><p>US Paycheck estimates what may land in your bank account after federal income tax, state income tax, FICA, Medicare, local city tax and pre-tax deductions. SALT is modeled as an itemized state and local tax deduction subject to the applicable cap, not as a separate payroll withholding tax.</p><p>Enter gross pay, choose a pay frequency, and select your state — or type a ZIP code to detect the taxing city.</p><p>The math runs entirely on your iPhone, with no account, no server and no analytics.</p><p>It supports hourly, daily, weekly, biweekly, semi-monthly, monthly and annual pay, and each supported tax year can be switched on the home screen.</p><p>Every rate traces to a primary source, including IRS Rev. Proc. 2025-32 and the 2026 SSA wage base announcement.</p></div>
+  </section>
+
+  <section class="section" aria-labelledby="learn-title">
+    <h2 id="learn-title">Learn the basics</h2>
+    <div class="prose">
+      <p>New to paycheck deductions? Read our guide to <a href="../blog/gross-pay-vs-net-pay/">gross pay vs. net pay</a>, including federal income tax, FICA, 401(k), HSA, insurance premiums, and how to estimate take-home pay before accepting a job offer.</p>
+    </div>
   </section>
 
   <section class="section" aria-labelledby="features-title">
@@ -172,6 +179,16 @@
     <ul class="checklist"><li>No account, no login and no email required.</li><li>No tracking, no analytics, no ads and no third-party SDKs.</li><li>No server: the app makes zero network requests in normal use.</li><li>Pro purchases are handled by Apple; no salary data is involved.</li></ul>
   </section>
 
+  <section class="section" aria-labelledby="tax-data-title">
+    <h2 id="tax-data-title">Tax years, sources and limitations</h2>
+    <div class="prose">
+      <p><strong>Supported tax years:</strong> the app currently highlights 2026 tax-year data; additional available years can be selected on the home screen when included in the app.</p>
+      <p><strong>Last updated:</strong> December 10, 2026. State and local rules can change during the year, so the in-app tax database is the authoritative version for each calculation.</p>
+      <p><strong>Sources and methodology:</strong> federal rates and brackets are based on IRS guidance, including Rev. Proc. 2025-32; Social Security wage-base figures are based on the SSA announcement. State and local rates are entered from publicly available state and local tax sources and are applied according to the app's documented calculation model.</p>
+      <p><strong>Disclaimer:</strong> US Paycheck provides estimates for planning and comparison only. It is not tax, legal or financial advice, and it does not replace official IRS, state or local guidance, a payroll provider, or a qualified tax professional. Actual withholding and tax liability depend on your W-4, deductions, filing status, location and other facts.</p>
+    </div>
+  </section>
+
   <section class="section" aria-labelledby="shots-title">
     <h2 id="shots-title">Screenshots</h2>
     <div class="gallery"><figure class="shot">
@@ -241,7 +258,7 @@
     <!-- Social links intentionally omitted until real accounts exist. Add X / LinkedIn / YouTube URLs here. -->
   </div>
   <nav aria-label="Products"><h2 class="foot-title">Products</h2><ul><li><a href="../rocksort/">RockSort</a></li><li><a href="../seeora/">Seeora</a></li><li><a href="../us-paycheck/">US Paycheck</a></li><li><a href="../jotlet/">Jotlet</a></li><li><a href="../echora/">Echora</a></li></ul></nav>
-  <nav aria-label="Company"><h2 class="foot-title">Company</h2><ul><li><a href="../about/">About</a></li><li><a href="../contact/">Contact</a></li><li><a href="../media-kit/">Media Kit</a></li><li><a href="../press/">Press &amp; Fact Sheet</a></li><li><a href="../privacy-policy/">Privacy Policy</a></li><li><a href="../support/">Support &amp; FAQ</a></li><li><a href="../terms/">Terms of Use</a></li></ul></nav>
+  <nav aria-label="Company"><h2 class="foot-title">Company</h2><ul><li><a href="../blog/">Blog</a></li><li><a href="../about/">About</a></li><li><a href="../contact/">Contact</a></li><li><a href="../media-kit/">Media Kit</a></li><li><a href="../press/">Press &amp; Fact Sheet</a></li><li><a href="../privacy-policy/">Privacy Policy</a></li><li><a href="../support/">Support &amp; FAQ</a></li><li><a href="../terms/">Terms of Use</a></li></ul></nav>
   <p class="foot-copy">© 2026 OneSolve Studio. All product names and screenshots are the property of OneSolve Studio.</p>
 </footer>
 </body>
