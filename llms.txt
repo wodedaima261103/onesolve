@@ -25,6 +25,7 @@ OneSolve apps keep working data on the device. Prices are in USD and vary by App
 
 - [Gross Pay vs. Net Pay: What's the Difference?](https://wodedaima261103.github.io/onesolve/blog/gross-pay-vs-net-pay/): Gross pay, net pay, common deductions, FICA, 401(k), HSA and how to estimate take-home pay.
 - [Biweekly vs. Semimonthly Pay: What's the Difference?](https://wodedaima261103.github.io/onesolve/blog/biweekly-vs-semimonthly-pay/): 26 vs 24 paychecks per year, three-paycheck months, withholding and budgeting.
+- [Why a Missed Day Shouldn't Break Your Habit Streak](https://wodedaima261103.github.io/onesolve/blog/adhd-habit-tracker-missed-day/): ADHD-friendly habit tracking, backfill, rest days, gentle reminders and avoiding streak guilt.
 
 ## Notes
 
