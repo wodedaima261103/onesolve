@@ -214,12 +214,27 @@ PowerShell 示例：
 - “已编入索引”只代表进入 Google 数据库，**不等于有排名或流量**；排名靠内容质量、外链和长期运营。
 - 通用搜索里 `site:` 查不到，不能作为“未收录”的权威结论；权威状态只看 GSC。
 
-### 9.2 Bing Webmaster Tools（必应站长工具）
+### 9.2 Bing 收录：IndexNow 自动推送（首选）+ 后台手动提交（备选）
 
-地址：https://www.bing.com/webmasters
+Bing 后台地址：https://www.bing.com/webmasters
 
-- sitemap 已于 2026-12-09 提交并显示 Success；
-- 每篇新文章用“URL 提交 / Submit URLs”补提交；
+- sitemap 已于 2026-12-09 提交并显示 Success。
+- 2026-12-14 起启用 **IndexNow（微软等支持的即时推送协议）**：新文章发布后用脚本把 URL 直接 POST（提交）给 Bing，不依赖 Bing 网页后台。当天后台在代理下持续白屏、手动提交结果无法确认，故改用此通道。
+- 密钥文件：仓库根目录 `8969ae7568854a56ba41b30110eccea8.txt`（内容为 32 位 key），**禁止删除或改名**；本地备份在 `_process/indexnow_key.txt`。
+- 端点：`https://api.indexnow.org/indexnow`（备用 `https://www.bing.com/indexnow`）。成功返回 `202 Accepted`（已接收、等待异步抓取），**202 不等于已收录**；`403` 多为 key 文件未上线或不可访问，`422` 为 URL 与 host 不符，`429` 为触发配额。
+- 每次可提交 sitemap 全部 URL（单次最多 10000 条）；新文章发布后重跑即可。重复提交同一 URL 无惩罚，但也不会改变抓取优先级。
+- 可复用 PowerShell（经代理，自动读取 sitemap 与 key）：
+
+```powershell
+$proxy='http://127.0.0.1:7890'; $root='H:\极简工具矩阵'
+$key=(Get-Content "$root\_process\indexnow_key.txt" -Raw).Trim()
+$base='https://wodedaima261103.github.io/onesolve'
+$urls=@(([xml](Get-Content "$root\sitemap.xml" -Raw)).urlset.url.loc)
+$body=[ordered]@{ host='wodedaima261103.github.io'; key=$key; keyLocation="$base/$key.txt"; urlList=$urls } | ConvertTo-Json -Depth 5
+Invoke-WebRequest 'https://api.indexnow.org/indexnow' -Method Post -ContentType 'application/json; charset=utf-8' -Body $body -Proxy $proxy -UseBasicParsing
+```
+
+- 后台手动方式（备选）：左侧“URL Submission / 提交网址”→ 粘贴 URL → 提交。若页面白屏或控件不渲染，不要反复点击，改用上面的 IndexNow。
 - 必应收录通常比 Google 快，但同样不保证即时。
 
 ### 9.3 收录异常的判断
@@ -232,7 +247,7 @@ PowerShell 示例：
 
 ## 10. 发布后的观察节奏
 
-- **发布当天**：完成 GSC + Bing 提交，记录到交接文档。
+- **发布当天**：完成 GSC 请求编入索引 + IndexNow 推送（见 9.2），记录到交接文档。
 - **第 3–7 天**：在 GSC“网页索引编制”报告看是否已收录、有无抓取错误。
 - **第 2–4 周**：看 GSC 效果报告里的展示量、点击量、平均排名；展示量上升说明标题/摘要开始被展示，点击低再优化 title 和 description。
 - **每月**：检查一次文章中的官方数字是否过期（尤其社保基数、税率、年度政策）。
@@ -242,7 +257,7 @@ PowerShell 示例：
 
 ## 11. 红线与禁止事项
 
-1. **禁止删除或改名** `googledf6b406b84db6ce8.html`（GSC 验证文件）和 `BingSiteAuth.xml`（必应验证文件），否则站长平台所有权失效。
+1. **禁止删除或改名** `googledf6b406b84db6ce8.html`（GSC 验证文件）、`BingSiteAuth.xml`（必应验证文件）和 `8969ae7568854a56ba41b30110eccea8.txt`（IndexNow 密钥文件），否则站长平台所有权或即时推送验证失效。
 2. **禁止 `git add .` / `git add -A`**：根目录有大量无关未跟踪图片，只 add 本次明确文件。
 3. 打包、构建、上传 App Store Connect、提审、发布、删除/覆盖文件，必须等老板明确说“可以打包 / 可以发”；本 SOP 中的文档提交、git 推送、GSC/Bing 收录提交属于已授权的日常推广操作。
 4. Reddit、X（原 Twitter）等公开社媒的发帖、评论、私信，必须老板明确授权后才执行；新号养号期（注册时间短、Karma 低）不发带链接推广，避免被自动审核删帖或封号。
@@ -268,8 +283,9 @@ PowerShell 示例：
 
 | 文章 | URL | 发布 | GSC | Bing |
 |---|---|---|---|---|
-| Gross Pay vs. Net Pay | `/blog/gross-pay-vs-net-pay/` | 2026-12-10 | 2026-12-14 已请求（当时显示未编入） | 待确认 |
-| Biweekly vs. Semimonthly Pay | `/blog/biweekly-vs-semimonthly-pay/` | 2026-12-14 | 2026-12-14 已请求（显示已编入） | 待补提交 |
+| Gross Pay vs. Net Pay | `/blog/gross-pay-vs-net-pay/` | 2026-12-10 | 2026-12-14 已请求（当时显示未编入） | 2026-12-14 IndexNow 已推送（202） |
+| Biweekly vs. Semimonthly Pay | `/blog/biweekly-vs-semimonthly-pay/` | 2026-12-14 | 2026-12-14 已请求（显示已编入） | 2026-12-14 IndexNow 已推送（202） |
+| Why a Missed Day Shouldn't Break Your Habit Streak | `/blog/adhd-habit-tracker-missed-day/` | 2026-12-14 | 2026-12-14 已请求 | 2026-12-14 IndexNow 已推送（202） |
 
 ### 12.3 产品页与 App Store ID
 
@@ -280,6 +296,6 @@ PowerShell 示例：
 ### 12.4 已知待办
 
 1. **2027 年 1 月**：更新 gross-pay 文章的社保工资基数为 **$192,300**（SSA 已于 2026-10 公布；2026 年为 $184,500），改完重新提交 GSC/Bing。
-2. Bing 补提交 biweekly 文章，并确认 gross-pay 的 Bing 状态。
+2. Bing：2026-12-14 已通过 IndexNow 推送 sitemap 全部 20 个 URL（返回 202 Accepted）；后续在 Bing 后台“URL 检查 / 网站地图”确认抓取与收录状态即可，无需重复手动提交。
 3. Seeora 推广：单独制定选题与落地页优化（见推广计划）。
 4. 若将来购买独立域名：负责 301 重定向、GSC 地址变更、canonical/og/sitemap/robots 全局替换；域名所有权必须在老板本人账号并开启自动续费。
