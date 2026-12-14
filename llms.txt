@@ -21,8 +21,13 @@ OneSolve apps keep working data on the device. Prices are in USD and vary by App
 - [Support & FAQ](https://wodedaima261103.github.io/onesolve/support/): per-app purchase, data and troubleshooting answers.
 - [Terms of Use](https://wodedaima261103.github.io/onesolve/terms/): licence, purchases, refunds and estimates disclaimer.
 
+## Blog
+
+- [Gross Pay vs. Net Pay: What's the Difference?](https://wodedaima261103.github.io/onesolve/blog/gross-pay-vs-net-pay/): Gross pay, net pay, common deductions, FICA, 401(k), HSA and how to estimate take-home pay.
+- [Biweekly vs. Semimonthly Pay: What's the Difference?](https://wodedaima261103.github.io/onesolve/blog/biweekly-vs-semimonthly-pay/): 26 vs 24 paychecks per year, three-paycheck months, withholding and budgeting.
+
 ## Notes
 
-- App Store links are pending. Product pages mark download buttons with data-needs-store-link.
+- US Paycheck and Seeora link to the live App Store pages; RockSort, Jotlet and Echora use launch-notification mailto buttons while their builds are in review.
 - No ratings, download counts or reviews are published because none are verified.
 - Decision General (我有数) has no public page yet; the path /decision-general/ is reserved.
