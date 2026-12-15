@@ -23,6 +23,7 @@ OneSolve apps keep working data on the device. Prices are in USD and vary by App
 
 ## Blog
 
+- [The Ivy Lee Method: Why Six Tasks a Day Beat a Long To-Do List](https://wodedaima261103.github.io/onesolve/blog/ivy-lee-method/): The five-step six-task routine, what is legend about its 1918 origin, why a hard cap works, its limits, and how it combines with the Eisenhower Matrix.
 - [Gross Pay vs. Net Pay: What's the Difference?](https://wodedaima261103.github.io/onesolve/blog/gross-pay-vs-net-pay/): Gross pay, net pay, common deductions, FICA, 401(k), HSA and how to estimate take-home pay.
 - [Biweekly vs. Semimonthly Pay: What's the Difference?](https://wodedaima261103.github.io/onesolve/blog/biweekly-vs-semimonthly-pay/): 26 vs 24 paychecks per year, three-paycheck months, withholding and budgeting.
 - [Rest Days Are Not Failure: Building a Flexible Routine](https://wodedaima261103.github.io/onesolve/blog/rest-days-not-failure/): Planned rest vs. a forgotten check-in vs. an unexpected miss, with backfill and a non-punitive return.
