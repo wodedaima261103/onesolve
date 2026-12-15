@@ -286,8 +286,8 @@ Invoke-WebRequest 'https://api.indexnow.org/indexnow' -Method Post -ContentType 
 | Gross Pay vs. Net Pay | `/blog/gross-pay-vs-net-pay/` | 2026-12-10 | 2026-12-14 已请求（当时显示未编入） | 2026-12-14 IndexNow 已推送（202） |
 | Biweekly vs. Semimonthly Pay | `/blog/biweekly-vs-semimonthly-pay/` | 2026-12-14 | 2026-12-14 已请求（显示已编入） | 2026-12-14 IndexNow 已推送（202） |
 | Why a Missed Day Shouldn't Break Your Habit Streak | `/blog/adhd-habit-tracker-missed-day/` | 2026-12-14 | 2026-12-14 已请求 | 2026-12-14 IndexNow 已推送（202） |
-| How to Start a Habit With Just 1–2 Small Steps | `/blog/start-habit-with-small-steps/` | 2026-12-14 | 2026-12-15 补请求 | 2026-12-15 补推送 |
-| Rest Days Are Not Failure: Building a Flexible Routine | `/blog/rest-days-not-failure/` | 2026-12-15 | 待请求 | 待推送 |
+| How to Start a Habit With Just 1–2 Small Steps | `/blog/start-habit-with-small-steps/` | 2026-12-14 | 待补请求（12-15 桌面控制超时，未提交） | 2026-12-15 IndexNow 全量 22 条返回 200 |
+| Rest Days Are Not Failure: Building a Flexible Routine | `/blog/rest-days-not-failure/` | 2026-12-15 | 待请求（同上） | 2026-12-15 IndexNow 全量 22 条返回 200 |
 
 ### 12.3 产品页与 App Store ID
 
@@ -298,6 +298,6 @@ Invoke-WebRequest 'https://api.indexnow.org/indexnow' -Method Post -ContentType 
 ### 12.4 已知待办
 
 1. **2027 年 1 月**：更新 gross-pay 文章的社保工资基数为 **$192,300**（SSA 已于 2026-10 公布；2026 年为 $184,500），改完重新提交 GSC/Bing。
-2. Bing：2026-12-14 已通过 IndexNow 推送 sitemap 全部 20 个 URL（返回 202 Accepted）；后续在 Bing 后台“URL 检查 / 网站地图”确认抓取与收录状态即可，无需重复手动提交。
+2. Bing：2026-12-14 推送 20 条（202 Accepted）；2026-12-15 S2/S3 上线后重推 sitemap 全部 22 个 URL，`api.indexnow.org` 与 `www.bing.com/indexnow` 均返回 200（已接收，不等于收录）。后续在 Bing 后台“URL 检查 / 网站地图”确认抓取与收录状态即可，无需重复手动提交。
 3. Seeora 推广：单独制定选题与落地页优化（见推广计划）。
 4. 若将来购买独立域名：负责 301 重定向、GSC 地址变更、canonical/og/sitemap/robots 全局替换；域名所有权必须在老板本人账号并开启自动续费。
