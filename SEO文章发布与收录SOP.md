@@ -286,14 +286,15 @@ Invoke-WebRequest 'https://api.indexnow.org/indexnow' -Method Post -ContentType 
 | Gross Pay vs. Net Pay | `/blog/gross-pay-vs-net-pay/` | 2026-12-10 | 2026-12-14 已请求（当时显示未编入） | 2026-12-14 IndexNow 已推送（202） |
 | Biweekly vs. Semimonthly Pay | `/blog/biweekly-vs-semimonthly-pay/` | 2026-12-14 | 2026-12-14 已请求（显示已编入） | 2026-12-14 IndexNow 已推送（202） |
 | Why a Missed Day Shouldn't Break Your Habit Streak | `/blog/adhd-habit-tracker-missed-day/` | 2026-12-14 | 2026-12-14 已请求 | 2026-12-14 IndexNow 已推送（202） |
-| How to Start a Habit With Just 1–2 Small Steps | `/blog/start-habit-with-small-steps/` | 2026-12-14 | 待补请求（12-15 桌面控制超时，未提交） | 2026-12-15 IndexNow 全量 22 条返回 200 |
-| Rest Days Are Not Failure: Building a Flexible Routine | `/blog/rest-days-not-failure/` | 2026-12-15 | 待请求（同上） | 2026-12-15 IndexNow 全量 22 条返回 200 |
+| How to Start a Habit With Just 1–2 Small Steps | `/blog/start-habit-with-small-steps/` | 2026-12-14 | 2026-12-15 晚已请求（弹窗“已请求编入索引”，加入优先抓取队列） | 2026-12-15 IndexNow 全量 22 条返回 200 |
+| Rest Days Are Not Failure: Building a Flexible Routine | `/blog/rest-days-not-failure/` | 2026-12-15 | 2026-12-15 晚已请求（检查时显示“尚未收录”，请求后弹窗“已请求编入索引”） | 2026-12-15 IndexNow 全量 22 条返回 200 |
 
 ### 12.3 产品页与 App Store ID
 
 - US Paycheck（薪资税计算）：Apple ID `6820450654`，bundle `com.uspaycheck.app`，Pro 一次性 $3.99；网页只有营销页，**无在线计算器**。
 - Seeora（习惯打卡）：Apple ID `6816858218`，bundle `com.seeora.app`。
-- RockSort / Jotlet / Echora：在审或未上架，页面用 mailto 通知按钮，不得宣称已上架。
+- RockSort：Apple ID `6813386783`，bundle `com.rocksort.app`，2026-12-15 过审；官网已接通用商店链接 `https://apps.apple.com/app/id6813386783`（未硬编码地区，销售地区与真机可打开性待老板确认）。价格（月 $3.99／年 $29.99／终身 $69.99）与订阅试用仍以 ASC/RevenueCat 核实为准，未核实前不写固定试用。
+- Jotlet / Echora：仍在审，页面用 mailto 通知按钮，不得宣称已上架。
 
 ### 12.4 已知待办
 
@@ -301,3 +302,4 @@ Invoke-WebRequest 'https://api.indexnow.org/indexnow' -Method Post -ContentType 
 2. Bing：2026-12-14 推送 20 条（202 Accepted）；2026-12-15 S2/S3 上线后重推 sitemap 全部 22 个 URL，`api.indexnow.org` 与 `www.bing.com/indexnow` 均返回 200（已接收，不等于收录）。后续在 Bing 后台“URL 检查 / 网站地图”确认抓取与收录状态即可，无需重复手动提交。
 3. Seeora 推广：单独制定选题与落地页优化（见推广计划）。
 4. 若将来购买独立域名：负责 301 重定向、GSC 地址变更、canonical/og/sitemap/robots 全局替换；域名所有权必须在老板本人账号并开启自动续费。
+5. **GSC 手动请求配额（2026-12-15 晚）**：当日已成功请求 S2、S3、`/rocksort/`（均弹“已请求编入索引”）；随后请求 `/blog/` 时 GSC 提示“抱歉，我们无法处理这项请求，因为您今天已经超出了每日配额。请明天再尝试提交此网址”。故 `/blog/`、`/seeora/` 顺延至 2026-12-16 配额重置后优先补；sitemap 已含全部 URL、IndexNow 已全量推送，Bing 侧不受影响。注意 GSC 配额为账号/资源级，新站每日可请求次数可能更少，次日先补这两个，再按改动幅度决定其他页面。
