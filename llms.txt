@@ -31,6 +31,6 @@ OneSolve apps keep working data on the device. Prices are in USD and vary by App
 
 ## Notes
 
-- US Paycheck and Seeora link to the live App Store pages; RockSort, Jotlet and Echora use launch-notification mailto buttons while their builds are in review.
+- US Paycheck, Seeora and RockSort link to their App Store pages; Jotlet and Echora use launch-notification mailto buttons while their builds are in review.
 - No ratings, download counts or reviews are published because none are verified.
 - Decision General (我有数) has no public page yet; the path /decision-general/ is reserved.
