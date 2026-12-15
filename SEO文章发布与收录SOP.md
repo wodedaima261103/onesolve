@@ -286,6 +286,8 @@ Invoke-WebRequest 'https://api.indexnow.org/indexnow' -Method Post -ContentType 
 | Gross Pay vs. Net Pay | `/blog/gross-pay-vs-net-pay/` | 2026-12-10 | 2026-12-14 已请求（当时显示未编入） | 2026-12-14 IndexNow 已推送（202） |
 | Biweekly vs. Semimonthly Pay | `/blog/biweekly-vs-semimonthly-pay/` | 2026-12-14 | 2026-12-14 已请求（显示已编入） | 2026-12-14 IndexNow 已推送（202） |
 | Why a Missed Day Shouldn't Break Your Habit Streak | `/blog/adhd-habit-tracker-missed-day/` | 2026-12-14 | 2026-12-14 已请求 | 2026-12-14 IndexNow 已推送（202） |
+| How to Start a Habit With Just 1–2 Small Steps | `/blog/start-habit-with-small-steps/` | 2026-12-14 | 2026-12-15 补请求 | 2026-12-15 补推送 |
+| Rest Days Are Not Failure: Building a Flexible Routine | `/blog/rest-days-not-failure/` | 2026-12-15 | 待请求 | 待推送 |
 
 ### 12.3 产品页与 App Store ID
 
