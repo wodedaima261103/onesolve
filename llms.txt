@@ -23,6 +23,7 @@ OneSolve apps keep working data on the device. Prices are in USD and vary by App
 
 ## Blog
 
+- [Do the Hardest Task First: What the Frog and the Big Rocks Really Mean](https://wodedaima261103.github.io/onesolve/blog/hardest-task-first/): The "eat the frog" rule from Brian Tracy's 2001 book, the Twain misattribution traced to Chamfort, Covey's jar-of-rocks story, why no direct study exists, and how the yearly→monthly→daily six decides which task is the frog.
 - [The Eisenhower Matrix Meets the Ivy Lee Method: A Year–Month–Day Plan](https://wodedaima261103.github.io/onesolve/blog/eisenhower-matrix/): Where the urgent/important quote really comes from (Eisenhower 1954, quoting an unnamed college president) and how Covey built the four boxes in 1989; what a matrix leaves undone; why the two methods chain into yearly six, monthly six and daily six.
 - [The Ivy Lee Method: Why Six Tasks a Day Beat a Long To-Do List](https://wodedaima261103.github.io/onesolve/blog/ivy-lee-method/): The five-step six-task routine, what is legend about its 1918 origin, why a hard cap works, its limits, and how it combines with the Eisenhower Matrix.
 - [Gross Pay vs. Net Pay: What's the Difference?](https://wodedaima261103.github.io/onesolve/blog/gross-pay-vs-net-pay/): Gross pay, net pay, common deductions, FICA, 401(k), HSA and how to estimate take-home pay.
