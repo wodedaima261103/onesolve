@@ -305,6 +305,6 @@ Invoke-WebRequest 'https://api.indexnow.org/indexnow' -Method Post -ContentType 
 3. Seeora 推广：单独制定选题与落地页优化（见推广计划）。
 4. 若将来购买独立域名：负责 301 重定向、GSC 地址变更、canonical/og/sitemap/robots 全局替换；域名所有权必须在老板本人账号并开启自动续费。
 5. **GSC 手动请求配额（2026-12-15 晚）**：当日已成功请求 S2、S3、`/rocksort/`（均弹“已请求编入索引”）；随后请求 `/blog/` 时 GSC 提示“抱歉，我们无法处理这项请求，因为您今天已经超出了每日配额。请明天再尝试提交此网址”。故 `/blog/`、`/seeora/` 顺延至 2026-12-16 配额重置后优先补；sitemap 已含全部 URL、IndexNow 已全量推送，Bing 侧不受影响。注意 GSC 配额为账号/资源级，新站每日可请求次数可能更少，次日先补这两个，再按改动幅度决定其他页面。
-6. **2026-12-16 GSC 待补清单（更新）**：①`/blog/`（列表页，已三次顺延）；②`/seeora/`（已顺延一次）；③`/blog/ivy-lee-method/`（R1）；④`/blog/eisenhower-matrix/`（R2，本次新增）。配额不够就按此顺序做，前两个优先。
+6. **2026-12-16 GSC 待补清单（上午尝试后更新）**：昨日配额今日已重置（未再出现“超出每日配额”），但①`/blog/`、②`/seeora/` 网址检查均显示“网页已编入索引”，点击“请求编入索引”后均弹 **“提交您的索引编制请求时出现了问题。请稍后重试。”**（GSC 提交接口临时错误，非配额、非登录；是否实际进入优先队列无法确认，未重复点击）。③R1 `/blog/ivy-lee-method/`、④R2 `/blog/eisenhower-matrix/` 本次尚未尝试。待 GSC 提交接口恢复后按 ①→②→③→④ 顺序补；若仍报同样错误则顺延并记录，不反复重试。sitemap 24 条与 IndexNow（R1/R2 发布时均 200）已覆盖，Bing 侧与 Google 自动发现不受影响。
 7. **产品事实口径（2026-12-16 修正）**：RockSort 的 Pro（付费版）权益以 `H:\rocksort\src\lib\i18n.ts` 的 `payBenefit*` 为准，现为**晚间复盘（Evening review）、明日计划（Plan tomorrow）、月度六件（Monthly 6）、年度六件（Yearly 6）、数据备份/导出/导入**；**分享成果自 2026-10-31 起为免费功能**，不得列为付费权益。全站与推广文档中旧的「weekly review and sharing（周复盘与分享）」表述已全部纠正；**今后写文一律不得出现“周复盘”**。
 6. **2026-12-16 GSC 待补清单（按优先级）**：①`/blog/`（列表页，已两次顺延）；②`/blog/ivy-lee-method/`（R1 新发，首推产品首篇）；③`/seeora/`（已顺延一次）。若配额不足，先做 ①②，`/seeora/` 顺延；R2 发布后同理只请求新文章 + 列表页。
