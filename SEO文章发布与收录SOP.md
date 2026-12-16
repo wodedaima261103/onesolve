@@ -290,6 +290,7 @@ Invoke-WebRequest 'https://api.indexnow.org/indexnow' -Method Post -ContentType 
 | Rest Days Are Not Failure: Building a Flexible Routine | `/blog/rest-days-not-failure/` | 2026-12-15 | 2026-12-15 晚已请求（检查时显示“尚未收录”，请求后弹窗“已请求编入索引”） | 2026-12-15 IndexNow 全量 22 条返回 200 |
 | The Ivy Lee Method: Why Six Tasks a Day Beat a Long To-Do List（RockSort 首推首篇） | `/blog/ivy-lee-method/` | 2026-12-15 | 待补（当日配额用尽，顺延 2026-12-16 优先请求） | 2026-12-15 IndexNow 全量 23 条返回 200 |
 | The Eisenhower Matrix Meets the Ivy Lee Method: A Year–Month–Day Plan（RockSort 第二篇，含两方法结合卖点） | `/blog/eisenhower-matrix/` | 2026-12-16 | 待补（与 R1 同批，2026-12-16 配额重置后优先） | 2026-12-15 晚 IndexNow 全量 24 条返回 200 |
+| Do the Hardest Task First: What the Frog and the Big Rocks Really Mean（RockSort 第三篇） | `/blog/hardest-task-first/` | 2026-12-16 | 待补（与 R1/R2 同批，配额重置后请求） | 2026-12-16 IndexNow 全量 25 条返回 200 |
 
 ### 12.3 产品页与 App Store ID
 
