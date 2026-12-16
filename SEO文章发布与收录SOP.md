@@ -296,7 +296,7 @@ Invoke-WebRequest 'https://api.indexnow.org/indexnow' -Method Post -ContentType 
 
 - US Paycheck（薪资税计算）：Apple ID `6820450654`，bundle `com.uspaycheck.app`，Pro 一次性 $3.99；网页只有营销页，**无在线计算器**。
 - Seeora（习惯打卡）：Apple ID `6816858218`，bundle `com.seeora.app`。
-- RockSort：Apple ID `6813386783`，bundle `com.rocksort.app`，2026-12-15 过审；官网已接通用商店链接 `https://apps.apple.com/app/id6813386783`（未硬编码地区，销售地区与真机可打开性待老板确认）。价格（月 $3.99／年 $29.99／终身 $69.99）与订阅试用仍以 ASC/RevenueCat 核实为准，未核实前不写固定试用。
+- RockSort：Apple ID `6813386783`，bundle `com.rocksort.app`，2026-12-15 过审；官网已接通用商店链接 `https://apps.apple.com/app/id6813386783`。2026-12-16 经代理多区查询：美/港/台/日/英/加/澳/新已上架（美区 release 2026-12-14，下载免费），中国区未上架；真机购买链路待验。价格（月 $3.99／年 $29.99／终身 $69.99）以 ASC 为准；老板口头称“首周免费”，但月/年两商品 introductory offer 与 RevenueCat 同步未逐商品核实，核实前不写固定试用。
 - Jotlet / Echora：仍在审，页面用 mailto 通知按钮，不得宣称已上架。
 
 ### 12.4 已知待办
