@@ -6,11 +6,11 @@ OneSolve apps keep working data on the device. Prices are in USD and vary by App
 
 ## Apps
 
-- [RockSort: Six Priorities Daily](https://wodedaima261103.github.io/onesolve/rocksort/): Plan six daily priorities with the Ivy Lee method and Eisenhower Matrix. Offline, no account, no ads.
-- [Seeora](https://wodedaima261103.github.io/onesolve/seeora/): A quiet habit tracker for daily routines, streaks, backfill and rest days — no guilt, no ads, no account.
-- [US Paycheck](https://wodedaima261103.github.io/onesolve/us-paycheck/): Estimate take-home pay for all 50 states with federal, state, FICA, Medicare and local city tax — on-device.
-- [Jotlet](https://wodedaima261103.github.io/onesolve/jotlet/): Capture text, voice and photos in seconds. On-device notes with no folders, no streaks and no account.
-- [Echora](https://wodedaima261103.github.io/onesolve/echora/): A local-first memory keeper: write once, and it returns on the day you chose, with its own arrival ritual.
+- [RockSort: Six Priorities Daily](https://wodedaima261103.github.io/onesolve/rocksort/): Plan six daily priorities with the Ivy Lee method and Eisenhower Matrix. Offline, no account, no ads. App Store: https://apps.apple.com/app/id6813386783 (free download; monthly $3.99, yearly $29.99, one-time lifetime $69.99 in-app purchases; USD, varies by region; available in the US and other storefronts, not mainland China; facts verified 2026-12-17).
+- [Seeora](https://wodedaima261103.github.io/onesolve/seeora/): A quiet habit tracker for daily routines, streaks, backfill and rest days — no guilt, no ads, no account. App Store: https://apps.apple.com/us/app/id6816858218 (free download; one-time Pro $4.99; a 7-day local Pro preview can be claimed manually in the app and does not auto-charge; US storefront, not mainland China; facts verified 2026-12-17).
+- [US Paycheck](https://wodedaima261103.github.io/onesolve/us-paycheck/): Estimate take-home pay for all 50 states with federal, state, FICA, Medicare and local city tax — on-device. App Store: https://apps.apple.com/us/app/id6820450654 (free core estimate; one-time Pro $3.99; USD, varies by region; US storefront; facts verified 2026-12-17).
+- [Jotlet](https://wodedaima261103.github.io/onesolve/jotlet/): Capture text, voice and photos in seconds. On-device notes with no folders, no streaks and no account. Status: in App Store review; launch notification via mailto, no App Store link yet.
+- [Echora](https://wodedaima261103.github.io/onesolve/echora/): A local-first memory keeper: write once, and it returns on the day you chose, with its own arrival ritual. Status: in App Store review; launch notification via mailto, no App Store link yet.
 
 ## Pages
 

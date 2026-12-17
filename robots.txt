@@ -4,4 +4,23 @@ Allow: /
 # Public site only. Build notes and internal launch documents stay out of the index.
 Disallow: /_internal/
 
+# AI search and retrieval crawlers: explicitly allowed so the site can be
+# discovered and cited by generative search. These rules restate the default
+# Allow: / policy; add a Disallow here only if a specific training crawler
+# should be blocked while search/retrieval crawlers remain allowed.
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Bytespider
+Allow: /
+User-agent: CCBot
+Allow: /
+
 Sitemap: https://wodedaima261103.github.io/onesolve/sitemap.xml
