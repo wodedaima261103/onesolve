@@ -291,6 +291,8 @@ Invoke-WebRequest 'https://api.indexnow.org/indexnow' -Method Post -ContentType 
 | The Ivy Lee Method: Why Six Tasks a Day Beat a Long To-Do List（RockSort 首推首篇） | `/blog/ivy-lee-method/` | 2026-12-15 | 待补（当日配额用尽，顺延 2026-12-16 优先请求） | 2026-12-15 IndexNow 全量 23 条返回 200 |
 | The Eisenhower Matrix Meets the Ivy Lee Method: A Year–Month–Day Plan（RockSort 第二篇，含两方法结合卖点） | `/blog/eisenhower-matrix/` | 2026-12-16 | 待补（与 R1 同批，2026-12-16 配额重置后优先） | 2026-12-15 晚 IndexNow 全量 24 条返回 200 |
 | Do the Hardest Task First: What the Frog and the Big Rocks Really Mean（RockSort 第三篇） | `/blog/hardest-task-first/` | 2026-12-16 | 待补（与 R1/R2 同批，配额重置后请求） | 2026-12-16 IndexNow 全量 25 条返回 200 |
+| How to Plan Tomorrow's Six Tasks Tonight（RockSort 第六篇，明日计划） | `/blog/plan-tomorrow-tonight/` | 2026-12-18 | 2026-12-18 已请求（加入优先抓取队列） | 2026-12-18 IndexNow 全量 29 条返回 200 |
+| Is RockSort a Habit Tracker? Here's What It Actually Does（RockSort 第十四篇，清单≠习惯追踪器） | `/blog/rocksort-vs-habit-tracker/` | 2026-12-18 | 2026-12-18 已请求（加入优先抓取队列） | 2026-12-18 IndexNow 全量 29 条返回 200 |
 
 ### 12.3 产品页与 App Store ID
 
