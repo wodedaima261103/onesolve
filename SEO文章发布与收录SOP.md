@@ -293,6 +293,7 @@ Invoke-WebRequest 'https://api.indexnow.org/indexnow' -Method Post -ContentType 
 | Do the Hardest Task First: What the Frog and the Big Rocks Really Mean（RockSort 第三篇） | `/blog/hardest-task-first/` | 2026-12-16 | 待补（与 R1/R2 同批，配额重置后请求） | 2026-12-16 IndexNow 全量 25 条返回 200 |
 | How to Plan Tomorrow's Six Tasks Tonight（RockSort 第六篇，明日计划） | `/blog/plan-tomorrow-tonight/` | 2026-12-18 | 2026-12-18 已请求（加入优先抓取队列） | 2026-12-18 IndexNow 全量 29 条返回 200 |
 | Is RockSort a Habit Tracker? Here's What It Actually Does（RockSort 第十四篇，清单≠习惯追踪器） | `/blog/rocksort-vs-habit-tracker/` | 2026-12-18 | 2026-12-18 已请求（加入优先抓取队列） | 2026-12-18 IndexNow 全量 29 条返回 200 |
+| How Much Tax Is Taken Out of a Paycheck?（US Paycheck U3 第三篇，含 FICA 7.65%、2026/2027 社保基数、W-4 预扣与 6 万美元实例） | `/blog/how-much-tax-taken-out/` | 2026-12-20 | 2026-12-20 已请求（检查显示“尚未收录”，实测后弹窗“已请求编入索引”，加入优先抓取队列） | 2026-12-20 IndexNow 全量 31 条返回 200 |
 
 ### 12.3 产品页与 App Store ID
 
@@ -312,3 +313,4 @@ Invoke-WebRequest 'https://api.indexnow.org/indexnow' -Method Post -ContentType 
 7. **产品事实口径（2026-12-16 修正）**：RockSort 的 Pro（付费版）权益以 `H:\rocksort\src\lib\i18n.ts` 的 `payBenefit*` 为准，现为**晚间复盘（Evening review）、明日计划（Plan tomorrow）、月度六件（Monthly 6）、年度六件（Yearly 6）、数据备份/导出/导入**；**分享成果自 2026-10-31 起为免费功能**，不得列为付费权益。全站与推广文档中旧的「weekly review and sharing（周复盘与分享）」表述已全部纠正；**今后写文一律不得出现“周复盘”**。
 6. **2026-12-16 GSC 待补清单（按优先级）**：①`/blog/`（列表页，已两次顺延）；②`/blog/ivy-lee-method/`（R1 新发，首推产品首篇）；③`/seeora/`（已顺延一次）。若配额不足，先做 ①②，`/seeora/` 顺延；R2 发布后同理只请求新文章 + 列表页。
 8. **2026-12-20 GSC 补请求结果**：R1 `/blog/ivy-lee-method/`、R2 `/blog/eisenhower-matrix/` 检查均显示“尚未收录”，点“请求编入索引”后均弹“已请求编入索引”，加入优先抓取队列；本次未触配额、无接口临时错误，表格已回填。①`/blog/`、③`/seeora/` 仍维持 2026-12-16 接口临时错误记录（是否实际入队未确认），后续在 GSC“网页索引编制”报告复查即可，不反复点击。
+9. **2026-12-20 GSC 报告现状（数据日期 2026/12/14）**：资源概览显示“11 个网页已编入索引 / 1 个网页未编入索引”，`/blog/` 与 `/seeora/` 已不在“未收录”之列，可反证 12-16 的接口报错请求实际已生效。GSC 报表有 6 天延迟，12-15 之后的 3 篇新文章（plan-tomorrow-tonight、rocksort-vs-habit-tracker、how-much-tax-taken-out）尚未体现在该数字里，属正常现象。**操作提示**：GSC 网址检查页不能用 `inspect?...&id=<URL>` 拼 URL 打开（404），必须走“网址检查”搜索框；该搜索框 `set_value` 会被 React（前端框架）清空，须先 click 聚焦再 `typeText`；“请求编入索引”会先跑 1–2 分钟实测，期间不重复点击。
