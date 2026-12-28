@@ -1,5 +1,5 @@
 App: US Paycheck
-Landing page: https://wodedaima261103.github.io/onesolve/us-paycheck/
+Landing page: https://getonesolve.com/us-paycheck/
 Tagline: See your real take-home pay in seconds.
 Short description (108 chars): Estimate take-home pay for all 50 states with federal, state, FICA, Medicare and local city tax — on-device.
 

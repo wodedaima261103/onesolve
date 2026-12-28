@@ -1,5 +1,5 @@
 App: RockSort: Six Priorities Daily
-Landing page: https://wodedaima261103.github.io/onesolve/rocksort/
+Landing page: https://getonesolve.com/rocksort/
 Tagline: Six tasks a day, starting with the most important one.
 Short description (101 chars): Plan six daily priorities with the Ivy Lee method and Eisenhower Matrix. Offline, no account, no ads.
 

@@ -1,5 +1,5 @@
 App: Jotlet
-Landing page: https://wodedaima261103.github.io/onesolve/jotlet/
+Landing page: https://getonesolve.com/jotlet/
 Tagline: Two seconds to get the thought out.
 Short description (102 chars): Capture text, voice and photos in seconds. On-device notes with no folders, no streaks and no account.
 

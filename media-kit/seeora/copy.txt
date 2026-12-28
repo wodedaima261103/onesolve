@@ -1,5 +1,5 @@
 App: Seeora
-Landing page: https://wodedaima261103.github.io/onesolve/seeora/
+Landing page: https://getonesolve.com/seeora/
 Tagline: See yourself getting better.
 Short description (105 chars): A quiet habit tracker for daily routines, streaks, backfill and rest days — no guilt, no ads, no account.
 

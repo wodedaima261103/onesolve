@@ -23,4 +23,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://wodedaima261103.github.io/onesolve/sitemap.xml
+Sitemap: https://getonesolve.com/sitemap.xml

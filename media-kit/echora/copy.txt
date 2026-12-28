@@ -1,5 +1,5 @@
 App: Echora
-Landing page: https://wodedaima261103.github.io/onesolve/echora/
+Landing page: https://getonesolve.com/echora/
 Tagline: Time brings back what matters.
 Short description (106 chars): A local-first memory keeper: write once, and it returns on the day you chose, with its own arrival ritual.
 
