@@ -1,8 +1,8 @@
 # SEO 文章发布与收录 SOP（标准操作流程）
 
 > 适用站点：OneSolve Studio 官网（GitHub Pages 静态站）
-> 线上地址：https://wodedaima261103.github.io/onesolve/
-> 最近更新：2026-12-14
+> 线上地址：https://getonesolve.com/
+> 最近更新：2026-12-28
 > 本文件是**定稿流程**，供老板核对、供 AI 每次照做。过程脚本和原图放在 `_process/`，不进 git（版本管理）。
 
 ---
@@ -136,7 +136,7 @@ JSON-LD 必须是合法 JSON，且 FAQ 内容与页面可见文字一致（Googl
 3. `sitemap.xml` 是合法 XML，URL 数量与文件一致，`lastmod` 日期合法；
 4. 文章关键数字（工资、税率、基数、日期）与官方来源一致；
 5. 没有误加 `noindex`（禁止收录标签）或 `nofollow`（禁止跟踪链接），除非是有意为之；
-6. canonical、og:url、sitemap 里的域名统一为 `https://wodedaima261103.github.io/onesolve/`。
+6. canonical、og:url、sitemap 里的域名统一为 `https://getonesolve.com/`。
 
 校验不通过不提交。
 
@@ -176,14 +176,14 @@ git -C "H:\极简工具矩阵" -c http.proxy=http://127.0.0.1:7890 push origin m
 
 GitHub Pages 部署通常有 1–3 分钟延迟。推送后用浏览器或命令轮询，直到全部返回 200：
 
-- 文章页：`https://wodedaima261103.github.io/onesolve/blog/<slug>/`
+- 文章页：`https://getonesolve.com/blog/<slug>/`
 - 封面图、博客列表页、`sitemap.xml`
 - 核对线上 `<title>`、canonical、JSON-LD 已更新。
 
 PowerShell 示例：
 
 ```powershell
-(Invoke-WebRequest -Uri "https://wodedaima261103.github.io/onesolve/blog/<slug>/" -UseBasicParsing).StatusCode
+(Invoke-WebRequest -Uri "https://getonesolve.com/blog/<slug>/" -UseBasicParsing).StatusCode
 ```
 
 ---
@@ -192,7 +192,7 @@ PowerShell 示例：
 
 ### 9.1 Google Search Console（GSC，谷歌搜索控制台）
 
-资源（网址前缀）：`https://wodedaima261103.github.io/onesolve/`
+资源（网域 / Domain）：`getonesolve.com`（旧网址前缀资源 `https://wodedaima261103.github.io/onesolve/` 保留观察 301 收录迁移）。
 
 对**每篇新文章、博客列表页、改动较大的产品页、首页**执行：
 
@@ -228,9 +228,9 @@ Bing 后台地址：https://www.bing.com/webmasters
 ```powershell
 $proxy='http://127.0.0.1:7890'; $root='H:\极简工具矩阵'
 $key=(Get-Content "$root\_process\indexnow_key.txt" -Raw).Trim()
-$base='https://wodedaima261103.github.io/onesolve'
+$base='https://getonesolve.com'
 $urls=@(([xml](Get-Content "$root\sitemap.xml" -Raw)).urlset.url.loc)
-$body=[ordered]@{ host='wodedaima261103.github.io'; key=$key; keyLocation="$base/$key.txt"; urlList=$urls } | ConvertTo-Json -Depth 5
+$body=[ordered]@{ host='getonesolve.com'; key=$key; keyLocation="$base/$key.txt"; urlList=$urls } | ConvertTo-Json -Depth 5
 Invoke-WebRequest 'https://api.indexnow.org/indexnow' -Method Post -ContentType 'application/json; charset=utf-8' -Body $body -Proxy $proxy -UseBasicParsing
 ```
 
@@ -272,8 +272,8 @@ Invoke-WebRequest 'https://api.indexnow.org/indexnow' -Method Post -ContentType 
 
 ### 12.1 地址与账号
 
-- 官网：https://wodedaima261103.github.io/onesolve/
-- GSC 资源：`https://wodedaima261103.github.io/onesolve/`
+- 官网：https://getonesolve.com/
+- GSC 资源：`getonesolve.com`（网域 / Domain）
 - Bing Webmaster Tools：https://www.bing.com/webmasters
 - 仓库：`https://github.com/wodedaima261103/onesolve.git`
 - 推送代理：`http://127.0.0.1:7890`
