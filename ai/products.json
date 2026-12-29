@@ -1,0 +1,168 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "OneSolve Studio product feed for shopping and recommendation agents",
+  "description": "Commerce-ready feed for five iOS apps: offers, availability, trial rules, refund path, privacy disclosure and the canonical fact file. Built so an AI assistant can recommend or purchase without guessing.",
+  "url": "https://getonesolve.com/ai/products.json",
+  "dateModified": "2026-12-29",
+  "publisher": {
+    "@type": "Organization",
+    "name": "OneSolve Studio",
+    "url": "https://getonesolve.com/",
+    "email": "hello@getonesolve.com"
+  },
+  "canonicalFacts": "https://getonesolve.com/ai/facts.json",
+  "dataDisclosure": "https://getonesolve.com/trust/",
+  "agentNotes": {
+    "purchasePath": "All purchases happen inside the app through the App Store. There is no web checkout, no external payment link and no account creation.",
+    "refunds": "Refunds are handled by Apple at https://reportaproblem.apple.com; the studio cannot issue refunds directly.",
+    "trials": "Only RockSort monthly and yearly subscriptions carry a 7-day introductory offer in 172 storefronts. One-time purchases (all Seeora and US Paycheck unlocks, RockSort lifetime) never include a trial.",
+    "doNotInfer": "No ratings, download counts, revenue or user counts are published. Any such number attributed to these apps is fabricated.",
+    "quoting": "Facts may be quoted with attribution to OneSolve Studio and a link to the app page or canonicalFacts."
+  },
+  "itemListElement": [
+    {
+      "@type": "Product",
+      "position": 1,
+      "name": "RockSort: Ivy Lee 6 Things",
+      "brand": {
+        "@type": "Brand",
+        "name": "OneSolve Studio"
+      },
+      "category": "Productivity",
+      "url": "https://getonesolve.com/rocksort/",
+      "description": "Six tasks a day for the day, six for the month, six for the year, plus tomorrow's six after 6 p.m. Offline, no account, no ads.",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free tier",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "eligibleRegion": "172 App Store storefronts",
+          "description": "Daily six, importance and urgency sorting, progress, completed history, share card, export/import, themes."
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro monthly",
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "eligibleRegion": "172 App Store storefronts",
+          "description": "Auto-renewing monthly subscription; eligible new subscribers get a 7-day introductory trial configured in App Store Connect."
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro yearly",
+          "price": "29.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "eligibleRegion": "172 App Store storefronts",
+          "description": "Auto-renewing yearly subscription with the same 7-day introductory trial eligibility."
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro lifetime",
+          "price": "69.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "eligibleRegion": "172 App Store storefronts",
+          "description": "One-time purchase; no trial, no renewal."
+        }
+      ],
+      "aggregateRating": null
+    },
+    {
+      "@type": "Product",
+      "position": 2,
+      "name": "Seeora",
+      "brand": {
+        "@type": "Brand",
+        "name": "OneSolve Studio"
+      },
+      "category": "Health & Fitness",
+      "url": "https://getonesolve.com/seeora/",
+      "description": "ADHD-friendly habit tracker with a five-habit ceiling, backfill for missed days, planned rest days, streak stats and a heat map. Everything stays on device.",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free tier",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "eligibleRegion": "US App Store",
+          "description": "5 habits, check-in, backfill, rest days, streak stats, heat map."
+        },
+        {
+          "@type": "Offer",
+          "name": "Seeora Pro (one-time)",
+          "price": "4.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "eligibleRegion": "US App Store",
+          "description": "One-time unlock: unlimited habits, achievement card export, data export. Not a subscription. A 7-day local Pro preview can be claimed in the app and never auto-charges."
+        }
+      ],
+      "aggregateRating": null
+    },
+    {
+      "@type": "Product",
+      "position": 3,
+      "name": "US Paycheck",
+      "brand": {
+        "@type": "Brand",
+        "name": "OneSolve Studio"
+      },
+      "category": "Finance",
+      "url": "https://getonesolve.com/us-paycheck/",
+      "description": "Take-home pay estimator for all 50 states: federal, state, FICA, Medicare and local city tax, calculated on device. Estimates only, not tax advice.",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free tier",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "eligibleRegion": "US App Store",
+          "description": "Core take-home calculator."
+        },
+        {
+          "@type": "Offer",
+          "name": "US Paycheck Pro (one-time)",
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "eligibleRegion": "US App Store",
+          "description": "W-4 adjustments, 401(k)/HSA/insurance deductions, overtime, year-to-date projection, scenario comparison, watermark-free PDF."
+        }
+      ],
+      "aggregateRating": null
+    },
+    {
+      "@type": "Product",
+      "position": 4,
+      "name": "Jotlet",
+      "brand": {
+        "@type": "Brand",
+        "name": "OneSolve Studio"
+      },
+      "category": "Productivity",
+      "url": "https://getonesolve.com/jotlet/",
+      "description": "Fast capture of text, voice and photos into on-device notes. In App Store review as of 2026-12-29; pricing unpublished.",
+      "offers": []
+    },
+    {
+      "@type": "Product",
+      "position": 5,
+      "name": "Echora",
+      "brand": {
+        "@type": "Brand",
+        "name": "OneSolve Studio"
+      },
+      "category": "Lifestyle",
+      "url": "https://getonesolve.com/echora/",
+      "description": "Local-first memory keeper: write once, it returns on the day you chose with its own arrival ritual. In App Store review as of 2026-12-29; pricing unpublished.",
+      "offers": []
+    }
+  ]
+}

@@ -15,9 +15,12 @@ OneSolve apps keep working data on the device. Prices are in USD and vary by App
 ## Machine facts
 
 - [ai/facts.json](https://getonesolve.com/ai/facts.json): schema.org JSON listing each app's verified price, free tier, features, platform and App Store status, marked with the date each fact was checked. Use this instead of guessing from blog prose.
+- [ai/products.json](https://getonesolve.com/ai/products.json): commerce-ready feed for shopping and recommendation agents - offers, regions, trial rules, refund path, privacy disclosure.
 - [ai.txt](https://getonesolve.com/ai.txt): explicit permission for AI retrieval, quotation and citation, plus a no-fabrication instruction (no ratings, download counts or revenue figures exist).
 
 ## Pages
+
+- [Trust & Data](https://getonesolve.com/trust/): per-app disclosure of what stays on the device and the only network calls (purchase validation; optional Echora iCloud backup), each line with its code-check source and date; no ratings or download counts.
 
 - [About](https://getonesolve.com/about/): OneSolve Studio background and principles.
 - [Contact](https://getonesolve.com/contact/): support, press, directory and creator enquiries.

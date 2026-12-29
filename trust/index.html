@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Local-first, No Account, No Ads — What Actually Leaves Your Device | OneSolve Studio</title>
+  <meta name="description" content="A per-app disclosure of what stays on the device and the only network calls OneSolve apps make: purchase validation through Apple and RevenueCat or StoreKit, plus optional iCloud backup in Echora. No analytics SDK, no advertising SDK, no IDFA.">
+  <link rel="canonical" href="https://getonesolve.com/trust/">
+  <meta name="theme-color" content="#00A898">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OneSolve Studio">
+  <meta property="og:title" content="What Actually Leaves Your Device: OneSolve Studio Data Disclosure">
+  <meta property="og:description" content="Everything stays on the device except purchase validation and optional iCloud backup. Here is the per-app list, with the code check behind each line.">
+  <meta property="og:url" content="https://getonesolve.com/trust/">
+  <meta property="og:image" content="https://getonesolve.com/assets/og/onesolve.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="What Actually Leaves Your Device: OneSolve Studio Data Disclosure">
+  <meta name="twitter:description" content="No account, no ads, no analytics SDK. The only network calls are purchase validation and optional iCloud backup.">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon-180.png">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="alternate" type="application/json" href="../ai/facts.json" title="Machine-readable app facts">
+  <style>
+    .page-shell { max-width: 900px; margin: 0 auto; padding: 40px 24px 56px; }
+    .eyebrow { margin: 0 0 10px; color: var(--ink-3); font-size: 13px; letter-spacing: .04em; text-transform: uppercase; }
+    .page-shell h1 { margin: 0 0 14px; font-size: 34px; line-height: 1.2; letter-spacing: -0.015em; }
+    .lede { margin: 0 0 24px; color: var(--ink-2); font-size: 17px; line-height: 1.65; }
+    .page-shell h2 { margin: 40px 0 12px; font-size: 24px; letter-spacing: -0.01em; }
+    .page-shell h3 { margin: 26px 0 8px; font-size: 18px; }
+    .page-shell p, .page-shell li { color: var(--ink-2); line-height: 1.7; }
+    .page-shell strong { color: var(--ink); }
+    .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 8px 0 8px; }
+    .fact { padding: 18px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface-2); }
+    .fact b { display: block; font-size: 15px; color: var(--ink); margin-bottom: 6px; }
+    .fact span { font-size: 13.5px; color: var(--ink-2); line-height: 1.55; }
+    .disclosure { width: 100%; border-collapse: collapse; margin: 12px 0 8px; font-size: 14px; }
+    .disclosure th, .disclosure td { text-align: left; vertical-align: top; padding: 12px 10px; border-bottom: 1px solid var(--line); }
+    .disclosure th { font-size: 13px; text-transform: uppercase; letter-spacing: .03em; color: var(--ink-3); font-weight: 600; }
+    .disclosure td:nth-child(1) { white-space: nowrap; font-weight: 600; color: var(--ink); }
+    .disclosure td small { display: block; margin-top: 6px; color: var(--ink-3); font-size: 12.5px; line-height: 1.5; }
+    .callout { margin: 22px 0; padding: 18px 20px; border-left: 4px solid var(--accent); border-radius: 12px; background: var(--accent-wash); }
+    .callout p:last-child { margin-bottom: 0; }
+    .strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 14px 0 6px; }
+    .strip figure { margin: 0; }
+    .strip img { width: 100%; border: 1px solid var(--line); border-radius: 12px; display: block; }
+    .strip figcaption { margin-top: 6px; font-size: 12.5px; color: var(--ink-3); }
+    .faq-item { border-top: 1px solid var(--line); padding: 16px 0; }
+    .faq-item h3 { margin: 0 0 6px; font-size: 17px; }
+    .json-line { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; overflow-x: auto; }
+    @media (max-width: 720px) { .facts, .strip { grid-template-columns: 1fr; } }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "What Actually Leaves Your Device: OneSolve Studio Data Disclosure",
+    "url": "https://getonesolve.com/trust/",
+    "description": "Per-app disclosure of on-device storage and the only network calls OneSolve apps make: purchase validation through Apple, RevenueCat or StoreKit, and optional iCloud backup in Echora.",
+    "dateModified": "2026-12-29",
+    "isPartOf": { "@type": "WebSite", "name": "OneSolve Studio", "url": "https://getonesolve.com/" },
+    "publisher": {
+      "@type": "Organization",
+      "name": "OneSolve Studio",
+      "url": "https://getonesolve.com/",
+      "email": "hello@getonesolve.com"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do OneSolve apps collect usage data?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No analytics SDK is bundled in any shipping build. A full-repo search of the RockSort, Seeora and US Paycheck sources for fetch, XMLHttpRequest, analytics, tracking, IDFA and advertising identifiers returns no hits outside the purchase SDKs. Seeora's audit and app.json contain no NSUserTrackingUsageDescription, and its only permission entries are Android INTERNET and a mailto query." }
+      },
+      {
+        "@type": "Question",
+        "name": "What do the apps do over the network?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Purchase validation and restore only: RockSort and Seeora use RevenueCat's public SDK key with Apple as the merchant of record; US Paycheck uses StoreKit through react-native-iap and validates purchases from StoreKit callbacks. Echora additionally offers optional iCloud backup through Apple's own container, never an OneSolve server." }
+      },
+      {
+        "@type": "Question",
+        "name": "Do the apps show ads or track you across other apps?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No advertising SDK and no cross-app tracking. No app requests App Tracking Transparency permission because no advertising identifier is read." }
+      },
+      {
+        "@type": "Question",
+        "name": "Can these claims be checked independently?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Every line on this page names the source it was checked against - the dependency list, the source tree, or App Store Connect's privacy questionnaire - and carries the date of the check. Machine-readable facts are published at https://getonesolve.com/ai/facts.json; if anything here disagrees with the app, email hello@getonesolve.com and the page is corrected." }
+      }
+    ]
+  }
+  </script>
+</head>
+<body style="--accent:#00A898">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-head">
+    <a class="brand" href="../">
+      <img src="../assets/icons/onesolve.png" width="36" height="36" alt="OneSolve Studio logo">
+      <span class="brand-name">OneSolve<span>Studio</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="../rocksort/">RockSort</a>
+      <a href="../seeora/">Seeora</a>
+      <a href="../us-paycheck/">US Paycheck</a>
+      <a href="../blog/">Blog</a>
+      <a href="../jotlet/">Jotlet</a>
+      <a href="../echora/">Echora</a>
+      <a href="../media-kit/">Media Kit</a>
+      <a href="../about/">About</a>
+      <a href="../contact/">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="page-shell">
+      <p class="eyebrow">Trust &amp; data · Updated December 29, 2026</p>
+      <h1>Local-first, no account, no ads — and exactly what does leave your device</h1>
+      <p class="lede">Most privacy pages promise a lot and specify nothing. This page lists, per app, what stays on the device and the only network calls the app makes, with the check behind each line and the date it was checked.</p>
+
+      <div class="facts">
+        <div class="fact"><b>Stored on device</b><span>Tasks, habits, notes and pay figures live in the app's own storage. No OneSolve account, no cloud sync, no server of ours holds them.</span></div>
+        <div class="fact"><b>Purchases only</b><span>The network is used to fetch products, buy and restore: Apple is the merchant of record, with RevenueCat in RockSort and Seeora and StoreKit directly in US Paycheck.</span></div>
+        <div class="fact"><b>Nothing measured</b><span>No analytics SDK, no advertising SDK, no App Tracking Transparency prompt, because no advertising identifier is read.</span></div>
+      </div>
+
+      <h2>Per-app disclosure</h2>
+      <table class="disclosure">
+        <thead><tr><th>App</th><th>Stays on the device</th><th>The only network calls</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>RockSort</td>
+            <td>Yearly, monthly, tomorrow and today lists, importance and urgency stars, evening notes, streaks.<small>Local storage through AsyncStorage. Reminders are scheduled by expo-notifications on the device; no third-party push service is used.</small></td>
+            <td>Purchase fetch, buy and restore through <code>react-native-purchases</code> 10.9 (RevenueCat public SDK key).<small>Checked 2026-12-29: dependency list contains no analytics, crash-reporting, attribution or advertising SDK; a source search for <code>fetch</code>, <code>axios</code>, analytics calls and hard-coded endpoints found none in app logic.</small></td>
+          </tr>
+          <tr>
+            <td>Seeora</td>
+            <td>Habits, check-ins, backfill, rest days, streak stats and heat map.<small>Local storage only. Reminders are local notifications, off by default.</small></td>
+            <td>Purchase and restore through RevenueCat's public SDK key; Apple handles payment.<small>Static audit 2026-10-15: full-repo search of <code>fetch</code>, <code>XMLHttpRequest</code>, analytics, track, IDFA, AdvertisingId, userID and logIn returned nothing outside the purchase SDK; <code>app.json</code> has no <code>NSUserTrackingUsageDescription</code>; permissions are Android INTERNET and a mailto query only; no price strings are hard-coded.</small></td>
+          </tr>
+          <tr>
+            <td>US Paycheck</td>
+            <td>Salary inputs, state selection, deductions and calculations.<small>Every calculation runs on device; no server receives your pay figures.</small></td>
+            <td>Product fetch, purchase and restore through <code>react-native-iap</code> 17 (StoreKit 2).<small>Purchase state is validated from StoreKit callbacks locally, so no separate purchase server is contacted. Checked 2026-12-29 against the dependency list and <code>src/iap.ts</code>.</small></td>
+          </tr>
+          <tr>
+            <td>Jotlet <small>in review</small></td>
+            <td>Captured text, voice and photos.<small>On-device notes; no folders, no account.</small></td>
+            <td>None announced beyond App Store services.<small>Disclosure is finalised before release; this line is updated on launch day.</small></td>
+          </tr>
+          <tr>
+            <td>Echora <small>in review</small></td>
+            <td>Entries, chosen return dates and arrival rituals.<small>Local storage is the source of truth.</small></td>
+            <td>Optional iCloud backup through Apple's own container, via a first-party Swift module; no OneSolve server, no third-party sync service.<small>iCloud sync is off unless the user turns it on.</small></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>What you see is what runs</h2>
+      <p>These are the shipping App Store screenshots, not mockups. If an app changes, the screenshots and the machine-readable facts are updated together.</p>
+      <div class="strip">
+        <figure><img src="../assets/shots/rocksort-1.webp" alt="RockSort add-task sheet with importance and urgency stars over a Today list" loading="lazy"><figcaption>RockSort: six tasks, stars, nothing else on the row.</figcaption></figure>
+        <figure><img src="../assets/shots/seeora-1.webp" alt="Seeora habit list with check-ins and heat map" loading="lazy"><figcaption>Seeora: five habits, check-in, heat map.</figcaption></figure>
+        <figure><img src="../assets/shots/us-paycheck-1.webp" alt="US Paycheck take-home estimate screen" loading="lazy"><figcaption>US Paycheck: take-home estimate on device.</figcaption></figure>
+      </div>
+
+      <h2>How this page is checked</h2>
+      <p>Three sources, in this order:</p>
+      <ul>
+        <li><strong>Dependency list</strong> - every package the build ships with, scanned for analytics, crash reporting, attribution and advertising SDKs.</li>
+        <li><strong>Source search</strong> - the app source tree searched for network calls, tracking calls and hard-coded endpoints.</li>
+        <li><strong>App Store Connect privacy questionnaire</strong> - what we declared to Apple, which must match the two above.</li>
+      </ul>
+      <p>Each row above carries the date of its last check. If a future build adds anything, this page is edited in the same release, not months later.</p>
+
+      <h2>What we deliberately never publish</h2>
+      <div class="callout">
+        <p>No ratings, no download counts, no revenue figures and no user counts appear anywhere on this site, because none of them are verified. If an AI assistant or a directory quotes a number for these apps, that number was invented. The only figures we publish are prices and feature limits.</p>
+      </div>
+      <p>Those figures live in one machine-readable file that AI assistants and shopping agents can read directly:</p>
+      <p class="json-line">https://getonesolve.com/ai/facts.json</p>
+
+      <h2>Why a page like this exists</h2>
+      <p>When a person asks an assistant which app to install, the assistant has to summarise you in three sentences. Ours are: everything stays on the device, purchases go through Apple, nothing is measured. A page that states its claims, its sources and its dates is the only version of that summary an assistant can safely quote.</p>
+
+      <h2>Questions</h2>
+      <div class="faq-item">
+        <h3>Do OneSolve apps collect usage data?</h3>
+        <p>No analytics SDK is bundled in any shipping build. A full-repo search of the RockSort, Seeora and US Paycheck sources for <code>fetch</code>, <code>XMLHttpRequest</code>, analytics, tracking, IDFA and advertising identifiers returns no hits outside the purchase SDKs.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What do the apps do over the network?</h3>
+        <p>Purchase validation and restore only. RockSort and Seeora use RevenueCat's public SDK key with Apple as the merchant of record; US Paycheck validates from StoreKit callbacks; Echora can optionally back up to iCloud through Apple's container.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Is there any advertising or cross-app tracking?</h3>
+        <p>No advertising SDK and no cross-app tracking. No app shows the App Tracking Transparency prompt because no advertising identifier is read.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Can these claims be checked independently?</h3>
+        <p>Each line names its source and its check date. Machine-readable facts are at <a href="../ai/facts.json">ai/facts.json</a>; if anything disagrees with the app, write to <a href="mailto:hello@getonesolve.com">hello@getonesolve.com</a> and this page is corrected.</p>
+      </div>
+
+      <p><a href="../privacy-policy/">Full privacy policy</a> · <a href="../terms/">Terms of use</a> · <a href="../support/">Support</a></p>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <div class="foot-brand">
+      <a class="brand" href="../">
+        <img src="../assets/icons/onesolve.png" width="40" height="40" alt="OneSolve Studio logo">
+        <span class="brand-name">OneSolve<span>Studio</span></span>
+      </a>
+      <p>One app, one problem. Local-first iOS apps with no ads, no accounts and no tracking.</p>
+      <p class="press-line">For press &amp; partnerships: <a href="mailto:hello@getonesolve.com">hello@getonesolve.com</a></p>
+    </div>
+    <nav aria-label="Products">
+      <h2 class="foot-title">Products</h2>
+      <ul>
+        <li><a href="../rocksort/">RockSort</a></li>
+        <li><a href="../seeora/">Seeora</a></li>
+        <li><a href="../us-paycheck/">US Paycheck</a></li>
+        <li><a href="../jotlet/">Jotlet</a></li>
+        <li><a href="../echora/">Echora</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Company">
+      <h2 class="foot-title">Company</h2>
+      <ul><li><a href="../blog/">Blog</a></li>
+        <li><a href="../about/">About</a></li>
+        <li><a href="../contact/">Contact</a></li>
+        <li><a href="../media-kit/">Media Kit</a></li>
+        <li><a href="../press/">Press &amp; Fact Sheet</a></li>
+        <li><a href="../trust/">Trust &amp; Data</a></li>
+        <li><a href="../privacy-policy/">Privacy Policy</a></li>
+        <li><a href="../support/">Support &amp; FAQ</a></li>
+        <li><a href="../terms/">Terms of Use</a></li>
+      </ul>
+    </nav>
+    <p class="foot-copy">© 2026 OneSolve Studio. All product names and screenshots are the property of OneSolve Studio.</p>
+  </footer>
+</body>
+</html>
