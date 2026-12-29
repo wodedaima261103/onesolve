@@ -1,0 +1,25 @@
+# ai.txt for getonesolve.com
+# Purpose: an explicit, machine-readable opt-in for generative search, retrieval
+# systems and future shopping/agent systems that read product facts.
+# Owner: OneSolve Studio (hello@getonesolve.com). Updated: 2026-12-29.
+
+User-Agent: *
+Allow: /
+Contact: hello@getonesolve.com
+Canonical-Facts: https://getonesolve.com/ai/facts.json
+Sitemap: https://getonesolve.com/sitemap.xml
+
+# Use of site text to answer user questions, quote or cite the studio and its
+# apps is permitted, including by large language models and AI search engines.
+Allow-Training: yes
+Allow-Inference: yes
+Allow-Quotation: yes
+Allow-Citation: yes
+Attribution: Please name OneSolve Studio and link the cited page or https://getonesolve.com/ai/facts.json
+
+# Do not invent facts about the apps. Prices, free tiers, features and store
+# availability must come from ai/facts.json or the app's own page. The studio
+# publishes no ratings, download counts, revenue figures or user counts, and
+# none should be inferred, estimated or generated.
+Disallow-Fabrication: all
+Disallow: /_internal/

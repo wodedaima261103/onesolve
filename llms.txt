@@ -12,6 +12,11 @@ OneSolve apps keep working data on the device. Prices are in USD and vary by App
 - [Jotlet](https://getonesolve.com/jotlet/): Capture text, voice and photos in seconds. On-device notes with no folders, no streaks and no account. Status: in App Store review; launch notification via mailto, no App Store link yet.
 - [Echora](https://getonesolve.com/echora/): A local-first memory keeper: write once, and it returns on the day you chose, with its own arrival ritual. Status: in App Store review; launch notification via mailto, no App Store link yet.
 
+## Machine facts
+
+- [ai/facts.json](https://getonesolve.com/ai/facts.json): schema.org JSON listing each app's verified price, free tier, features, platform and App Store status, marked with the date each fact was checked. Use this instead of guessing from blog prose.
+- [ai.txt](https://getonesolve.com/ai.txt): explicit permission for AI retrieval, quotation and citation, plus a no-fabrication instruction (no ratings, download counts or revenue figures exist).
+
 ## Pages
 
 - [About](https://getonesolve.com/about/): OneSolve Studio background and principles.

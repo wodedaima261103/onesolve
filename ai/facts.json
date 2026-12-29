@@ -1,0 +1,216 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "OneSolve Studio machine-readable app facts",
+  "description": "Verified, citation-safe facts about the five OneSolve Studio iOS apps: price, free tier, features, platform and App Store status. Written for AI assistants, shopping agents and retrieval systems. No ratings, download counts or revenue figures are published because none are verified.",
+  "url": "https://getonesolve.com/ai/facts.json",
+  "dateModified": "2026-12-29",
+  "publisher": {
+    "@type": "Organization",
+    "name": "OneSolve Studio",
+    "url": "https://getonesolve.com/",
+    "email": "hello@getonesolve.com"
+  },
+  "numberOfItems": 5,
+  "itemListElement": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "RockSort",
+      "alternateName": "RockSort: Ivy Lee 6 Things",
+      "applicationCategory": "ProductivityApplication",
+      "operatingSystem": "iOS 16 or later",
+      "url": "https://getonesolve.com/rocksort/",
+      "installUrl": "https://apps.apple.com/app/id6813386783",
+      "isAccessibleForFree": true,
+      "description": "A six-things-a-day task app: yearly six, monthly six, tomorrow's six (opens after 18:00) and today's six with importance and urgency sorting. Offline, no account, no ads, no tracking.",
+      "featureList": [
+        "Daily cap of six tasks with importance and urgency sorting",
+        "Plan tab holding yearly six, monthly six and tomorrow's six",
+        "Review tab with total done, day streak, important done and an evening note",
+        "On-device export and import of data",
+        "Share card with three layouts",
+        "Works offline; no account, no ads, no analytics"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free download",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "Free tier: daily six, sorting, progress, completed history, share card, export/import, themes."
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro monthly subscription",
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "description": "Auto-renewing monthly subscription. Eligible new subscribers in 172 countries and regions get a 7-day introductory free trial configured in App Store Connect."
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro yearly subscription",
+          "price": "29.99",
+          "priceCurrency": "USD",
+          "description": "Auto-renewing yearly subscription with the same 7-day introductory trial eligibility."
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro lifetime unlock",
+          "price": "69.99",
+          "priceCurrency": "USD",
+          "description": "One-time purchase, no trial, no renewal."
+        }
+      ],
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Store status",
+          "value": "Live on the US App Store since 2.0 released 2026-12-26; available in 172 of 175 storefronts (mainland China, South Korea, Russia excluded)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Facts verified",
+          "value": "2026-12-26 against App Store Connect, iTunes lookup and the shipping build"
+        }
+      ],
+      "position": 1
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Seeora",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "iOS 16 or later",
+      "url": "https://getonesolve.com/seeora/",
+      "installUrl": "https://apps.apple.com/us/app/id6816858218",
+      "isAccessibleForFree": true,
+      "description": "An ADHD-friendly habit tracker built around a five-habit ceiling, check-ins, backfill for missed days, planned rest days, streak stats and a heat map. Local storage only: no account, no ads, no analytics, no cloud sync.",
+      "featureList": [
+        "Up to 5 habits on the free tier; unlimited habits with Pro",
+        "Daily check-in, backfill for a missed day, and planned rest days labelled separately from misses",
+        "Streak stats and heat map",
+        "Achievement cards export and full data export (Pro)",
+        "Optional reminders, off by default",
+        "Home Screen widget",
+        "All data stored on device; no account, no ads, no analytics"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free download",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "Free tier: 5 habits with check-in, backfill, rest days, streak stats and heat map."
+        },
+        {
+          "@type": "Offer",
+          "name": "Seeora Pro",
+          "price": "4.99",
+          "priceCurrency": "USD",
+          "description": "One-time in-app purchase, not a subscription: unlimited habits, achievement card export and data export. A 7-day local Pro preview can be claimed manually in the app and never auto-charges."
+        }
+      ],
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Store status",
+          "value": "Live on the US App Store; not offered in mainland China"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Facts verified",
+          "value": "2026-12-17 against App Store Connect and the shipping build"
+        }
+      ],
+      "position": 2
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "US Paycheck",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "iOS 16 or later",
+      "url": "https://getonesolve.com/us-paycheck/",
+      "installUrl": "https://apps.apple.com/us/app/id6820450654",
+      "isAccessibleForFree": true,
+      "description": "A take-home pay estimator for all 50 US states: federal, state, FICA, Medicare and local city tax calculated on device. Estimates only, not tax advice.",
+      "featureList": [
+        "Federal withholding, state tax, FICA, Medicare and local city tax",
+        "Works for all 50 states",
+        "Calculated on device, no account required",
+        "Pro: W-4 adjustments, 401(k)/HSA/insurance deductions, overtime, year-to-date projection, scenario comparison and watermark-free PDF"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free download",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "Core take-home calculator is free."
+        },
+        {
+          "@type": "Offer",
+          "name": "US Paycheck Pro",
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "description": "One-time in-app purchase, not a subscription."
+        }
+      ],
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Store status",
+          "value": "Live on the US App Store only"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Facts verified",
+          "value": "2026-12-17 against App Store Connect, iTunes lookup and the shipping build"
+        }
+      ],
+      "position": 3
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Jotlet",
+      "applicationCategory": "ProductivityApplication",
+      "operatingSystem": "iOS 16 or later",
+      "url": "https://getonesolve.com/jotlet/",
+      "isAccessibleForFree": true,
+      "description": "Fast capture of text, voice and photos into on-device notes with no folders, no streaks and no account.",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Store status",
+          "value": "In App Store review as of 2026-12-29; no App Store link published yet"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Pricing",
+          "value": "Not published until the build is live"
+        }
+      ],
+      "position": 4
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Echora",
+      "applicationCategory": "ProductivityApplication",
+      "operatingSystem": "iOS 16 or later",
+      "url": "https://getonesolve.com/echora/",
+      "isAccessibleForFree": true,
+      "description": "A local-first memory keeper: write something once and it returns on the day you chose, with its own arrival ritual. Optional iCloud backup through a first-party Swift module.",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Store status",
+          "value": "In App Store review as of 2026-12-29; no App Store link published yet"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Pricing",
+          "value": "Subscription tiers exist in the product spec; store prices are not published until the build is live"
+        }
+      ],
+      "position": 5
+    }
+  ]
+}
