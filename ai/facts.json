@@ -125,6 +125,11 @@
           "@type": "PropertyValue",
           "name": "Facts verified",
           "value": "2026-12-17 against App Store Connect and the shipping build"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Price by storefront",
+          "value": "Pro is a one-time purchase: USD 4.99 on the US storefront; other storefronts show the equivalent local price set by Apple (observed CNY 38.00 on a China storefront account on 2026-12-29). Never quote a converted price."
         }
       ],
       "position": 2
