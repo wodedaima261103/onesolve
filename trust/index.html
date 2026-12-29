@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Local-first, No Account, No Ads — What Actually Leaves Your Device | OneSolve Studio</title>
-  <meta name="description" content="A per-app disclosure of what stays on the device and the only network calls OneSolve apps make: purchase validation through Apple and RevenueCat or StoreKit, plus optional iCloud backup in Echora. No analytics SDK, no advertising SDK, no IDFA.">
+  <meta name="description" content="A per-app disclosure of what stays on the device and the only network calls OneSolve apps make: purchase validation through Apple and RevenueCat or StoreKit, plus optional iCloud backup in Echora. No analytics or advertising SDK; RockSort ships one disclosed install-attribution SDK, no IDFA.">
   <link rel="canonical" href="https://getonesolve.com/trust/">
   <meta name="theme-color" content="#00A898">
   <meta property="og:type" content="website">
@@ -127,7 +127,7 @@
       <div class="facts">
         <div class="fact"><b>Stored on device</b><span>Tasks, habits, notes and pay figures live in the app's own storage. No OneSolve account, no cloud sync, no server of ours holds them.</span></div>
         <div class="fact"><b>Purchases only</b><span>The network is used to fetch products, buy and restore: Apple is the merchant of record, with RevenueCat in RockSort and Seeora and StoreKit directly in US Paycheck.</span></div>
-        <div class="fact"><b>Nothing measured</b><span>No analytics SDK, no advertising SDK, no App Tracking Transparency prompt, because no advertising identifier is read.</span></div>
+        <div class="fact"><b>Nothing profiled</b><span>No analytics or advertising SDK, and no App Tracking Transparency prompt because no advertising identifier is read. RockSort carries one install-attribution SDK, disclosed in full below and on the phone's own report.</span></div>
       </div>
 
       <h2>Per-app disclosure</h2>
@@ -137,7 +137,7 @@
           <tr>
             <td>RockSort</td>
             <td>Yearly, monthly, tomorrow and today lists, importance and urgency stars, evening notes, streaks.<small>Local storage through AsyncStorage. Reminders are scheduled by expo-notifications on the device; no third-party push service is used.</small></td>
-            <td>Purchase fetch, buy and restore through <code>react-native-purchases</code> 10.9 (RevenueCat public SDK key).<small>Checked 2026-12-29: dependency list contains no analytics, crash-reporting, attribution or advertising SDK; a source search for <code>fetch</code>, <code>axios</code>, analytics calls and hard-coded endpoints found none in app logic.</small></td>
+            <td>Purchase fetch, buy and restore through <code>react-native-purchases</code> 10.9 (RevenueCat public SDK key), plus install attribution through <code>@influto/react-native-sdk</code> 1.8.<small>Checked 2026-12-29 against the dependency list, the source tree and the phone's App Privacy Report: no analytics, crash-reporting or advertising SDK. The attribution SDK sends app version, SDK version, platform, a random per-install identifier, device model and brand, OS version, screen resolution, timezone and language. No IDFA, no App Tracking Transparency prompt, no device fingerprint. Purchase records reach the affiliate platform through a RevenueCat webhook, not from the app.</small></td>
           </tr>
           <tr>
             <td>Seeora</td>
@@ -170,6 +170,18 @@
         <figure><img src="../assets/shots/us-paycheck-1.webp" alt="US Paycheck take-home estimate screen" loading="lazy"><figcaption>US Paycheck: take-home estimate on device.</figcaption></figure>
       </div>
 
+
+      <h2>Evidence, on a real iPhone (2026-12-29)</h2>
+      <p>These are screenshots of iOS's own <em>App Privacy Report</em> (设置 → 隐私与安全性 → App 隐私报告) and of the Seeora purchase screen, taken by the studio owner on 2026-12-29. They replace our own claims with Apple's record.</p>
+      <div class="strip">
+        <figure><img src="../assets/trust/rocksort-domains.webp" alt="iOS App Privacy Report for RockSort listing amp-api.sandbox.apple.com, api.revenuecat.com, influ.to, mzstorekit-sb.itunes.apple.com and ocsp2.apple.com" loading="lazy"><figcaption>RockSort: five domains in total - Apple's App Store and StoreKit, RevenueCat, and influ.to for creator attribution. Nothing else.</figcaption></figure>
+        <figure><img src="../assets/trust/us-paycheck-domains.webp" alt="iOS App Privacy Report for US Paycheck listing only Apple domains" loading="lazy"><figcaption>US Paycheck: Apple domains only, no third-party server.</figcaption></figure>
+        <figure><img src="../assets/trust/network-activity.webp" alt="iOS App network activity ranking showing the studio apps with low counts" loading="lazy"><figcaption>Network activity ranked by volume: the studio apps sit at 2-5 contacts against the system's own assistants.</figcaption></figure>
+      </div>
+      <div class="callout">
+        <p><strong>What these screenshots corrected.</strong> Our first version of this page said RockSort's only network calls were purchases. Apple's report shows a third domain, <code>influ.to</code>. It is the attribution SDK behind creator referral codes, it is now listed above, and the privacy page inside the app still carries the older "no attribution" wording - that text is scheduled to change in the next build.</p>
+      </div>
+
       <h2>How this page is checked</h2>
       <p>Three sources, in this order:</p>
       <ul>
@@ -192,7 +204,7 @@
       <h2>Questions</h2>
       <div class="faq-item">
         <h3>Do OneSolve apps collect usage data?</h3>
-        <p>No analytics SDK is bundled in any shipping build. A full-repo search of the RockSort, Seeora and US Paycheck sources for <code>fetch</code>, <code>XMLHttpRequest</code>, analytics, tracking, IDFA and advertising identifiers returns no hits outside the purchase SDKs.</p>
+        <p>No analytics or advertising SDK is bundled in any shipping build. RockSort does ship one attribution SDK (InfluTo) so creator referral codes can be credited; it reports an install signal and technical fields listed above, with no advertising identifier. Seeora and US Paycheck call only Apple and RevenueCat endpoints.</p>
       </div>
       <div class="faq-item">
         <h3>What do the apps do over the network?</h3>

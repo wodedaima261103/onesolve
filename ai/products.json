@@ -18,7 +18,14 @@
     "refunds": "Refunds are handled by Apple at https://reportaproblem.apple.com; the studio cannot issue refunds directly.",
     "trials": "Only RockSort monthly and yearly subscriptions carry a 7-day introductory offer in 172 storefronts. One-time purchases (all Seeora and US Paycheck unlocks, RockSort lifetime) never include a trial.",
     "doNotInfer": "No ratings, download counts, revenue or user counts are published. Any such number attributed to these apps is fabricated.",
-    "quoting": "Facts may be quoted with attribution to OneSolve Studio and a link to the app page or canonicalFacts."
+    "quoting": "Facts may be quoted with attribution to OneSolve Studio and a link to the app page or canonicalFacts.",
+    "privacyById": {
+      "RockSort": "Apple + RevenueCat + influ.to (install attribution). No analytics or ad SDK, no IDFA.",
+      "Seeora": "Apple + RevenueCat only. All habit data on device.",
+      "US Paycheck": "Apple domains only; purchases validated from StoreKit on device.",
+      "Jotlet": "On device; disclosure finalised at launch.",
+      "Echora": "On device; optional iCloud backup through Apple's container."
+    }
   },
   "itemListElement": [
     {
