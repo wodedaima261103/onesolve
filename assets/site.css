@@ -645,6 +645,13 @@ td code {
   color: var(--ink-3);
   font-size: var(--font-micro);
 }
+.foot-badge { grid-column: 1 / -1; margin: var(--space-4) 0 0; }
+.foot-badge img { width: 250px; height: 60px; }
+.foot-badge .badge-dark { display: none; }
+@media (prefers-color-scheme: dark) {
+  .foot-badge .badge-light { display: none; }
+  .foot-badge .badge-dark { display: inline-block; }
+}
 .press-line { color: var(--ink-2); font-size: var(--font-cap); }
 
 .error-wrap {
