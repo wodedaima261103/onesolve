@@ -9,4 +9,4 @@ Jotlet is a note app that only records. It never asks you to check in, never cou
 Pricing: No free trial. The free plan is a fully working app with a 30-note cap; Pro is optional.
 Plans: Free $0 Forever; Pro monthly $1.99 per month; Pro yearly $9.99 per year; Pro lifetime $19.99 one-time
 
-Contact: onesolve@foxmail.com
+Contact: hello@getonesolve.com
