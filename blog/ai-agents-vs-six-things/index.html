@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Agents Remember Everything. Deciding Is Yours | OneSolve Studio</title>
+  <meta name="description" content="An AI agent can capture any task in a sentence. It cannot decide which six you do today. How capture and convergence divide the work, and why a hard cap beats infinite capacity.">
+  <link rel="canonical" href="https://getonesolve.com/blog/ai-agents-vs-six-things/">
+  <meta name="theme-color" content="#00A898">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="OneSolve Studio">
+  <meta property="og:title" content="An AI agent can remember everything. Deciding is still your job.">
+  <meta property="og:description" content="Agents solved capture and reminders. They did not solve the sentence "these six, and nothing else". A comparison of the two layers, with the mechanisms that make a cap work.">
+  <meta property="og:url" content="https://getonesolve.com/blog/ai-agents-vs-six-things/">
+  <meta property="og:image" content="https://getonesolve.com/assets/blog/ai-agents-vs-six-things.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="An AI agent can remember everything. Deciding is still your job.">
+  <meta name="twitter:description" content="Agents solved capture and reminders. They did not solve the sentence "these six, and nothing else". A comparison of the two layers, with the mechanisms that make a cap work.">
+  <meta name="twitter:image" content="https://getonesolve.com/assets/blog/ai-agents-vs-six-things.webp">
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon-180.png">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <style>
+    .article-shell { max-width: 820px; margin: 0 auto; }
+    .article-cover { margin: 0 0 8px; }
+    .article-cover img { width: 100%; aspect-ratio: 1200 / 630; object-fit: cover; border: 1px solid var(--line); border-radius: 20px; }
+    .article-header { padding: 40px 24px 24px; border-bottom: 1px solid var(--line); }
+    .article-meta { display: flex; flex-wrap: wrap; gap: 8px 16px; margin: 16px 0 0; color: var(--ink-3); font-size: 14px; }
+    .article-body { padding: 32px 24px 56px; }
+    .article-body h2 { margin: 40px 0 16px; font-size: 26px; line-height: 1.25; letter-spacing: -0.01em; }
+    .article-body h3 { margin: 28px 0 10px; font-size: 20px; line-height: 1.3; }
+    .article-body p, .article-body li { color: var(--ink-2); }
+    .article-body strong { color: var(--ink); }
+    .article-body ul, .article-body ol { padding-left: 24px; }
+    .article-body li { margin-bottom: 8px; }
+    .toc { margin: 24px 0 8px; padding: 20px 24px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface-2); }
+    .toc h2 { margin: 0 0 12px; font-size: 18px; }
+    .toc ol { margin: 0; padding-left: 22px; }
+    .toc a { text-decoration: none; }
+    .callout { margin: 24px 0; padding: 18px 20px; border-left: 4px solid var(--accent); border-radius: 12px; background: var(--accent-wash); }
+    .callout p:last-child { margin-bottom: 0; }
+    .article-cta { margin: 36px 0; padding: 28px; border: 1px solid var(--accent-line); border-radius: 20px; background: var(--accent-wash); }
+    .article-cta h2 { margin-top: 0; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+    .sources { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line); }
+    .breadcrumb { max-width: 1120px; margin: 0 auto; padding: 18px 24px 0; color: var(--ink-3); font-size: 13px; }
+    .breadcrumb a { text-decoration: none; }
+    .faq-list dt { margin-top: 22px; font-weight: 700; color: var(--ink); }
+    .faq-list dd { margin: 6px 0 0; color: var(--ink-2); }
+    .compare { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 15px; }
+    .compare th, .compare td { border: 1px solid var(--line); padding: 10px 12px; text-align: left; vertical-align: top; color: var(--ink-2); }
+    .compare th { background: var(--surface-2); color: var(--ink); font-weight: 700; }
+    .compare td:first-child { color: var(--ink); font-weight: 600; }
+    .scroll-wrap { overflow-x: auto; }
+    @media (max-width: 640px) {
+      .article-header, .article-body { padding-left: 18px; padding-right: 18px; }
+      .article-body h2 { font-size: 23px; }
+      .article-cta { padding: 22px; }
+      .compare { font-size: 14px; }
+    }
+  </style>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "An AI Agent Can Remember Everything. Deciding Is Still Your Job.",
+  "description": "An AI agent can capture any task in a sentence. It cannot decide which six you do today. How capture and convergence divide the work, and why a hard cap beats infinite capacity.",
+  "datePublished": "2026-12-31",
+  "dateModified": "2026-12-31",
+  "articleSection": "Method",
+  "keywords": "AI agent vs to-do app, AI task capture, six tasks a day, decision fatigue, RockSort, Ivy Lee method",
+  "image": "https://getonesolve.com/assets/blog/ai-agents-vs-six-things.webp",
+  "author": {
+    "@type": "Organization",
+    "name": "OneSolve Studio",
+    "url": "https://getonesolve.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "OneSolve Studio",
+    "url": "https://getonesolve.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://getonesolve.com/assets/icons/onesolve.png"
+    }
+  },
+  "mainEntityOfPage": "https://getonesolve.com/blog/ai-agents-vs-six-things/"
+}
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://getonesolve.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://getonesolve.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Agents vs Six Things",
+      "item": "https://getonesolve.com/blog/ai-agents-vs-six-things/"
+    }
+  ]
+}
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is RockSort an AI app?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. RockSort has no AI features: no auto-ranking, no summarising, no chat. Priority comes from two scores you set per task, and the order is computed from a fixed formula. An AI assistant can be used alongside it to capture tasks, but nothing generated by a model enters the list automatically."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I import tasks from an AI assistant or another app?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, through export and import on the Review tab, in both directions. Import respects the six-per-day cap: anything beyond six tasks for a day is skipped and reported rather than quietly added."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens when I try to add a seventh task?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The app declines and shows one message: today's six are full, finish or remove one, or come back tomorrow. There is no overflow list and no replace-in-place action, because both of them would let the cap be ignored."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does RockSort need an account or an internet connection?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No account, no cloud and no network calls for the task data. It works offline, and your list is stored on the device; backup is a file you export yourself."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which is better for a day that genuinely has fifteen things to do?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Neither, without a step in between. Six is a working limit, not a claim about reality: pick the six that would make the day a success, and let the other nine be scheduled, delegated or dropped. RockSort will not hold them for you — that is what a project tool or an agent's inbox is for."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body style="--accent:#00A898">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-head">
+    <a class="brand" href="../../">
+      <img src="../../assets/icons/onesolve.png" width="36" height="36" alt="OneSolve Studio logo">
+      <span class="brand-name">OneSolve<span>Studio</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="../../rocksort/">RockSort</a>
+      <a href="../../seeora/">Seeora</a>
+      <a href="../../us-paycheck/">US Paycheck</a>
+      <a href="../../blog/">Blog</a>
+      <a href="../../jotlet/">Jotlet</a>
+      <a href="../../echora/">Echora</a>
+      <a href="../../media-kit/">Media Kit</a>
+      <a href="../../about/">About</a>
+      <a href="../../contact/">Contact</a>
+    </nav>
+  </header>
+
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../../">Home</a>
+    <span aria-hidden="true"> / </span>
+    <a href="../">Blog</a>
+    <span aria-hidden="true"> / </span>
+    <span aria-current="page">Agents vs Six Things</span>
+  </nav>
+
+  <main id="main">
+    <article class="article-shell">
+      <header class="article-header">
+        <p class="eyebrow">AI Agents · December 31, 2026</p>
+        <h1>An AI Agent Can Remember Everything. Deciding Is Still Your Job.</h1>
+        <p class="lede">Agents have made capturing a task free. That is not the same as deciding. This is a comparison of two layers of the same pipeline, written by the person who makes the second one.</p>
+        <div class="article-meta">
+          <span>By OneSolve Studio</span>
+          <span>8 min read</span>
+          <span>Method / RockSort</span>
+        </div>
+      </header>
+
+      <figure class="article-cover">
+        <img src="../../assets/blog/ai-agents-vs-six-things.webp" width="1200" height="630" alt="A phone on a dark desk showing RockSort's six-task list, with a laptop in the background" fetchpriority="high" decoding="async">
+      </figure>
+
+      <div class="article-body">
+        <p>Ask an assistant to "remind me to call the bank on Friday" and it is done: the task exists, the reminder is set, and nothing was typed into a form. Judged as a capture tool, this generation of AI assistants is the best thing that has ever existed.</p>
+        <p>Then the same user opens their task list a week later and finds forty-one items, none of which they remember adding, and closes it.</p>
+        <p><strong>The short version:</strong> an agent answers "how do I not forget this?". A six-task list answers "which six do I actually do today?". Those are different questions, and the second one is where a day is won or lost. RockSort is not competing with an agent; it is the layer the agent does not have.</p>
+
+        <nav class="toc" aria-label="Table of contents">
+          <h2>In this article</h2>
+          <ol>
+            <li><a href="#pipeline">One pipeline, four steps, and the agent only owns one</a></li>
+            <li><a href="#capacity">Why unlimited capacity makes the list worse</a></li>
+            <li><a href="#wins">Where an agent genuinely wins</a></li>
+            <li><a href="#rule">What a fixed rule does that a model cannot</a></li>
+            <li><a href="#both">Running both together</a></li>
+            <li><a href="#limits">What RockSort does not do</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="pipeline">1. One Pipeline, Four Steps, and the Agent Only Owns One</h2>
+        <p>Every task travels the same road: it is captured, it is chosen, it is worked on, and it is reviewed. Each step asks a different question, and each one fails differently.</p>
+        <div class="scroll-wrap">
+        <table class="compare">
+          <thead><tr><th scope="col">Step</th><th scope="col">The question it answers</th><th scope="col">What does it well</th></tr></thead>
+          <tbody>
+            <tr><td>Capture</td><td>How do I not lose this?</td><td>An agent. Voice, chat, email, calendar, a photo of a receipt — nothing else is close.</td></tr>
+            <tr><td>Converge</td><td>Which six today?</td><td>Nothing automatic. This requires someone to give up the other thirty-five, and software has to force it.</td></tr>
+            <tr><td>Execute</td><td>What is in front of me now?</td><td>A screen with six lines on it, in a fixed order, and nothing else.</td></tr>
+            <tr><td>Review</td><td>Was my judgement right?</td><td>A record of what was scored, what was finished and what kept slipping.</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>An agent that does capture brilliantly changes the shape of the problem: the inbox is never empty, so the converge step has more to refuse than ever. The bottleneck moves downstream, exactly where a chat window cannot help.</p>
+
+        <h2 id="capacity">2. Why Unlimited Capacity Makes the List Worse</h2>
+        <p>Three mechanisms, none of them about memory.</p>
+        <h3>No cost to adding</h3>
+        <p>When an item costs nothing to add, adding it is not a decision. A note added to a list feels like progress; it is closer to writing something down and feeling relieved. The relief is real, and it is bought with a deferred decision.</p>
+        <h3>Ranking is the expensive part</h3>
+        <p>Ordering forty items by value is the hardest cognitive task of the day, and it lands at the hour with the least attention available. So it does not happen. The list keeps its insertion order, which is history, not priority.</p>
+        <h3>Everything screams at the same volume</h3>
+        <p>A reminder for "renew the domain" and a reminder for "buy milk" arrive as the same buzz. When all notifications are equal, none of them are information. The predictable response is to stop reading them, and then a missed item looks like carelessness when it was really a design outcome.</p>
+        <div class="callout">
+          <p><strong>The uncomfortable part:</strong> this is not a discipline problem. It is what an unbounded container does to a person. The fix is not a better container — it is a smaller one, with a rule attached.</p>
+        </div>
+
+        <h2 id="wins">3. Where an Agent Genuinely Wins</h2>
+        <p>It would be dishonest to write this as a scoreboard where our app wins every row. On the first row of the pipeline, the gap is not close:</p>
+        <ul>
+          <li><strong>Capture from anywhere.</strong> Speech, forwarded email, a calendar invite, a screenshot. RockSort takes typed text of up to 100 characters and nothing else.</li>
+          <li><strong>Recall.</strong> "What did I decide about the invoice in March?" is a chat question. RockSort keeps finished tasks and a set of counters; it does not search your history by meaning.</li>
+          <li><strong>Rescheduling when the day collapses.</strong> A meeting moves and an agent can rebuild the day around it. RockSort has no calendar and no automatic replanning: the plan is six lines you wrote, and if the day changes, you change it.</li>
+          <li><strong>Drafting.</strong> The email you were avoiding, the outline, the summary. A planner does none of this, by design.</li>
+        </ul>
+        <p>Use an agent for all four. The mistake is expecting the same tool to also say no to thirty-five of the forty-one items it just collected. Capture tools are rewarded for accepting; a filter is rewarded for refusing. One product cannot optimise for both.</p>
+
+        <h2 id="rule">4. What a Fixed Rule Does That a Model Cannot</h2>
+        <p>RockSort is a small app, and its constraints are the product. Six mechanisms, each of which is a decision the software makes on your behalf, every day, without asking.</p>
+        <h3>Six is a wall, not a suggestion</h3>
+        <p>When the day already holds six tasks, adding a seventh is not possible. The app returns one message: <em>Today's six are full — finish or remove one, or come back tomorrow.</em> There is no "replace" shortcut, no overflow list, no "just note it here" back door. You either delete something or accept that today is closed.</p>
+        <p>That single refusal is the whole difference from an agent's infinite inbox. A capacity that cannot be expanded forces the sentence "these six, and nothing else", and that sentence is the plan.</p>
+        <h3>Two stars per task, one fixed formula</h3>
+        <p>Every task carries an importance score and an urgency score, one to five stars each. The order is computed from them — importance weighted 0.6, urgency 0.4 — and it never changes because you are tired or because the loudest item is at the top. You are not arranging the list; you are telling it what you think, and the arrangement follows.</p>
+        <p>The AI alternative is the reverse: a model infers priority from deadlines, habits and language, and you cannot see the weights. When you cannot see the rule, you do not trust the order, and untrusted order is re-sorted by hand within a week. A boring rule you can read is worth more than a clever one you cannot.</p>
+        <h3>Three horizons, six each</h3>
+        <p>Year, month and day each hold six items, and a finished horizon closes with an archive message instead of quietly continuing. The daily six are anchored to a monthly six, which are anchored to a yearly six, so the morning's choice is not made in a vacuum. See <a href="../rocksort-2-plan-tab/">how the Plan tab holds all three</a>, and the <a href="../eisenhower-matrix/">importance-and-urgency logic</a> behind the sort.</p>
+        <h3>The evening gate</h3>
+        <p>Tomorrow's list does not open until the evening. Tap it at 2 p.m. and the app explains that today's work comes first. Planning tomorrow at midday is usually a comfortable way to avoid today; the gate is there because the method it follows — <a href="../plan-tomorrow-tonight/">write tomorrow's six tonight</a> — only works after the day has been lived.</p>
+        <h3>Unfinished work has to be faced</h3>
+        <p>The evening plan screen has two columns: what is still unfinished today, and what is being planned for tomorrow. Nothing rolls over silently. The unfinished item is on the screen while you choose, which is the only moment when the decision is cheap.</p>
+        <h3>A review that counts, not a dashboard</h3>
+        <p>The Review tab shows three numbers — total tasks done, day streak, and how many of the tasks you marked important were actually finished — plus completed history in reverse order. That third number is the only one an agent cannot produce about you, because it needs your original judgement on record to compare against.</p>
+
+        <h2 id="both">5. Running Both Together</h2>
+        <p>The working arrangement is unglamorous and takes four minutes:</p>
+        <ol>
+          <li><strong>Agent = inbox.</strong> Keep dumping into it all day: voice notes, forwarded mail, "remind me". Buy nothing with it except the certainty that nothing is lost.</li>
+          <li><strong>Six = filter.</strong> In the evening, open the inbox and move at most six things into tomorrow. Most days, fewer than six deserve to move.</li>
+          <li><strong>Score what moves.</strong> Two taps: how important, how urgent. The order settles itself.</li>
+          <li><strong>Review once a week.</strong> Look at the important-tasks-finished number. If it is low, the problem is upstream: you are promoting the wrong six.</li>
+        </ol>
+        <p>An agent with no filter produces a very well-organised version of the same unfinished day. A filter with no capture produces six tidy items and a memory full of leaks. Together they cover each other's weakness, and neither has to become the other.</p>
+
+        <h2 id="limits">6. What RockSort Does Not Do</h2>
+        <ul>
+          <li><strong>No projects, no sub-tasks, no dependencies.</strong> An eighty-part project needs a project tool. Six lines are for one day, not for a programme of work.</li>
+          <li><strong>No sync, no account, no web app.</strong> The data lives on the phone and moves by export and import. That is a deliberate trade: nothing to log into, nothing to leak, no server that can go down.</li>
+          <li><strong>No collaboration.</strong> If two people share the work, this app is the wrong shape.</li>
+          <li><strong>No AI inside.</strong> No summarising, no auto-ranking, no chat. The judgement stays with the person, which is the point — and also a real limitation if you wanted help making it.</li>
+        </ul>
+        <p>Said plainly: if your problem is that work lives in six different tools, RockSort will not gather it. If your problem is that everything is in one place and none of it is decided, that is exactly the problem a cap solves.</p>
+
+        <section class="article-cta" id="rocksort-cta">
+          <h2>Try the layer the agent does not have</h2>
+          <p>Install RockSort, put six tasks on tomorrow, and score them. The daily six, the sorting, the history and export are free; the month, the year, tomorrow's plan and the evening note are Pro at $3.99 a month with a 7-day trial, $29.99 a year, or $69.99 once.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://apps.apple.com/us/app/id6813386783" target="_blank" rel="noopener noreferrer">Download on the App Store</a>
+            <a class="btn btn-ghost" href="../../rocksort/">View RockSort details</a>
+          </div>
+          <p class="fineprint">Prices, currency and free-trial eligibility are shown by Apple at checkout and vary by region; purchases are processed by Apple. RockSort is a planning tool, not a productivity guarantee.</p>
+        </section>
+
+        <h2 id="faq">Frequently Asked Questions</h2>
+        <dl class="faq-list">
+          <dt>Is RockSort an AI app?</dt>
+          <dd>No. RockSort has no AI features: no auto-ranking, no summarising, no chat. Priority comes from two scores you set per task, and the order is computed from a fixed formula. An AI assistant can be used alongside it to capture tasks, but nothing generated by a model enters the list automatically.</dd>
+
+          <dt>Can I import tasks from an AI assistant or another app?</dt>
+          <dd>Yes, through export and import on the Review tab, in both directions. Import respects the six-per-day cap: anything beyond six tasks for a day is skipped and reported rather than quietly added.</dd>
+
+          <dt>What happens when I try to add a seventh task?</dt>
+          <dd>The app declines and shows one message: today's six are full, finish or remove one, or come back tomorrow. There is no overflow list and no replace-in-place action, because both of them would let the cap be ignored.</dd>
+
+          <dt>Does RockSort need an account or an internet connection?</dt>
+          <dd>No account, no cloud and no network calls for the task data. It works offline, and your list is stored on the device; backup is a file you export yourself.</dd>
+
+          <dt>Which is better for a day that genuinely has fifteen things to do?</dt>
+          <dd>Neither, without a step in between. Six is a working limit, not a claim about reality: pick the six that would make the day a success, and let the other nine be scheduled, delegated or dropped. RockSort will not hold them for you — that is what a project tool or an agent's inbox is for.</dd>
+
+        </dl>
+
+        <section class="sources" aria-labelledby="sources-title">
+          <h2 id="sources-title">Sources</h2>
+          <ul>
+            <li><a href="https://apps.apple.com/us/app/id6813386783" target="_blank" rel="noopener noreferrer">App Store listing: RockSort — Ivy Lee 6 Things (version 2.0), including the published in-app purchase prices</a></li>
+            <li><a href="https://getonesolve.com/rocksort/" target="_blank" rel="noopener noreferrer">RockSort product page: the year, month and day horizons, the cap, the evening plan and the review counters</a></li>
+            <li><a href="https://getonesolve.com/blog/rocksort-free-vs-pro/" target="_blank" rel="noopener noreferrer">RockSort Free vs Pro: what the free tier covers and what Pro adds</a></li>
+            <li><a href="https://getonesolve.com/blog/ivy-lee-method/" target="_blank" rel="noopener noreferrer">The Ivy Lee Method: where the six-task routine comes from, and its limits</a></li>
+            <li><a href="https://getonesolve.com/blog/eisenhower-matrix/" target="_blank" rel="noopener noreferrer">The Eisenhower Matrix meets the Ivy Lee Method: why importance and urgency are separate scores</a></li>
+          </ul>
+          <p class="fineprint">Written December 31, 2026 against RockSort version 2.0. This page describes what the app does and what the method claims; it is not a productivity guarantee. Statements about AI assistants are general descriptions of capture and reminder features, not claims about any specific vendor's product.</p>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-foot">
+    <div class="foot-brand">
+      <a class="brand" href="../../">
+        <img src="../../assets/icons/onesolve.png" width="40" height="40" alt="OneSolve Studio logo">
+        <span class="brand-name">OneSolve<span>Studio</span></span>
+      </a>
+      <p>One app, one problem. Local-first iOS apps with no ads, no accounts and no tracking.</p>
+      <p class="press-line">For press &amp; partnerships: <a href="mailto:hello@getonesolve.com">hello@getonesolve.com</a></p>
+    </div>
+    <nav aria-label="Products">
+      <h2 class="foot-title">Products</h2>
+      <ul>
+        <li><a href="../../rocksort/">RockSort</a></li>
+        <li><a href="../../seeora/">Seeora</a></li>
+        <li><a href="../../us-paycheck/">US Paycheck</a></li>
+        <li><a href="../../jotlet/">Jotlet</a></li>
+        <li><a href="../../echora/">Echora</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Company">
+      <h2 class="foot-title">Company</h2>
+      <ul><li><a href="../../blog/">Blog</a></li>
+        <li><a href="../../about/">About</a></li>
+        <li><a href="../../contact/">Contact</a></li>
+        <li><a href="../../media-kit/">Media Kit</a></li>
+        <li><a href="../../press/">Press &amp; Fact Sheet</a></li>
+        <li><a href="../../trust/">Trust &amp; Data</a></li><li><a href="../../privacy-policy/">Privacy Policy</a></li>
+        <li><a href="../../support/">Support &amp; FAQ</a></li>
+        <li><a href="../../terms/">Terms of Use</a></li>
+      </ul>
+    </nav>
+    <p class="foot-copy">© 2026 OneSolve Studio. All product names and screenshots are the property of OneSolve Studio.</p>
+  </footer>
+</body>
+</html>

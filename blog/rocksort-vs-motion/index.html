@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RockSort vs Motion: Who Decides the Order? | OneSolve Studio</title>
+  <meta name="description" content="Motion's AI schedules every task into your calendar. RockSort refuses the seventh task and sorts by two scores you set. Algorithmic scheduling versus a rule you can read.">
+  <link rel="canonical" href="https://getonesolve.com/blog/rocksort-vs-motion/">
+  <meta name="theme-color" content="#00A898">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="OneSolve Studio">
+  <meta property="og:title" content="RockSort vs Motion: who decides what you do next?">
+  <meta property="og:description" content="Motion plans the day for you and reshuffles it when meetings move. RockSort makes you plan it once, in the evening, with a cap of six. Different answers to the same question.">
+  <meta property="og:url" content="https://getonesolve.com/blog/rocksort-vs-motion/">
+  <meta property="og:image" content="https://getonesolve.com/assets/blog/rocksort-vs-motion.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="RockSort vs Motion: who decides what you do next?">
+  <meta name="twitter:description" content="Motion plans the day for you and reshuffles it when meetings move. RockSort makes you plan it once, in the evening, with a cap of six. Different answers to the same question.">
+  <meta name="twitter:image" content="https://getonesolve.com/assets/blog/rocksort-vs-motion.webp">
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon-180.png">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <style>
+    .article-shell { max-width: 820px; margin: 0 auto; }
+    .article-cover { margin: 0 0 8px; }
+    .article-cover img { width: 100%; aspect-ratio: 1200 / 630; object-fit: cover; border: 1px solid var(--line); border-radius: 20px; }
+    .article-header { padding: 40px 24px 24px; border-bottom: 1px solid var(--line); }
+    .article-meta { display: flex; flex-wrap: wrap; gap: 8px 16px; margin: 16px 0 0; color: var(--ink-3); font-size: 14px; }
+    .article-body { padding: 32px 24px 56px; }
+    .article-body h2 { margin: 40px 0 16px; font-size: 26px; line-height: 1.25; letter-spacing: -0.01em; }
+    .article-body h3 { margin: 28px 0 10px; font-size: 20px; line-height: 1.3; }
+    .article-body p, .article-body li { color: var(--ink-2); }
+    .article-body strong { color: var(--ink); }
+    .article-body ul, .article-body ol { padding-left: 24px; }
+    .article-body li { margin-bottom: 8px; }
+    .toc { margin: 24px 0 8px; padding: 20px 24px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface-2); }
+    .toc h2 { margin: 0 0 12px; font-size: 18px; }
+    .toc ol { margin: 0; padding-left: 22px; }
+    .toc a { text-decoration: none; }
+    .callout { margin: 24px 0; padding: 18px 20px; border-left: 4px solid var(--accent); border-radius: 12px; background: var(--accent-wash); }
+    .callout p:last-child { margin-bottom: 0; }
+    .article-cta { margin: 36px 0; padding: 28px; border: 1px solid var(--accent-line); border-radius: 20px; background: var(--accent-wash); }
+    .article-cta h2 { margin-top: 0; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+    .sources { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line); }
+    .breadcrumb { max-width: 1120px; margin: 0 auto; padding: 18px 24px 0; color: var(--ink-3); font-size: 13px; }
+    .breadcrumb a { text-decoration: none; }
+    .faq-list dt { margin-top: 22px; font-weight: 700; color: var(--ink); }
+    .faq-list dd { margin: 6px 0 0; color: var(--ink-2); }
+    .compare { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 15px; }
+    .compare th, .compare td { border: 1px solid var(--line); padding: 10px 12px; text-align: left; vertical-align: top; color: var(--ink-2); }
+    .compare th { background: var(--surface-2); color: var(--ink); font-weight: 700; }
+    .compare td:first-child { color: var(--ink); font-weight: 600; }
+    .scroll-wrap { overflow-x: auto; }
+    @media (max-width: 640px) {
+      .article-header, .article-body { padding-left: 18px; padding-right: 18px; }
+      .article-body h2 { font-size: 23px; }
+      .article-cta { padding: 22px; }
+      .compare { font-size: 14px; }
+    }
+  </style>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "RockSort vs Motion: Who Decides What You Do Next?",
+  "description": "Motion's AI schedules every task into your calendar. RockSort refuses the seventh task and sorts by two scores you set. Algorithmic scheduling versus a rule you can read.",
+  "datePublished": "2026-12-31",
+  "dateModified": "2026-12-31",
+  "articleSection": "Comparison",
+  "keywords": "RockSort vs Motion, AI calendar scheduling, auto-scheduling tasks, six tasks a day, daily planner comparison",
+  "image": "https://getonesolve.com/assets/blog/rocksort-vs-motion.webp",
+  "author": {
+    "@type": "Organization",
+    "name": "OneSolve Studio",
+    "url": "https://getonesolve.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "OneSolve Studio",
+    "url": "https://getonesolve.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://getonesolve.com/assets/icons/onesolve.png"
+    }
+  },
+  "mainEntityOfPage": "https://getonesolve.com/blog/rocksort-vs-motion/"
+}
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://getonesolve.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://getonesolve.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "RockSort vs Motion",
+      "item": "https://getonesolve.com/blog/rocksort-vs-motion/"
+    }
+  ]
+}
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does RockSort schedule tasks into a calendar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. RockSort has no calendar integration and does no automatic scheduling. It holds six tasks for the day in a fixed order and shows one reminder time per task if you set one."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does Motion cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "As reported from Motion's pricing page in late 2026: individuals pay $29 per month billed yearly ($348 per year) or $49 billed monthly for Pro AI, and $39 or $69 for Business AI. Team seats start at $19 per seat per month on annual billing. Motion lists no free plan, only a trial; confirm current prices on usemotion.com."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is a fixed rule worse than AI priority?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is less clever and more predictable. A fixed rule cannot read a deadline or a meeting, but it also cannot silently change its mind, and its weights fit in one sentence. For a daily list, predictability usually matters more than sophistication."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can RockSort reschedule my day when a meeting appears?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Nothing moves unless you move it. If the day changes, you edit the six or accept that fewer will be finished, and the Review tab records which ones were important, so the miss is visible rather than absorbed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which app is better for a large project?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Motion, or any project tool. RockSort deliberately has no projects, sub-tasks or dependencies; it is a daily list, and a large project needs a container plus a schedule before it needs a cap."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body style="--accent:#00A898">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-head">
+    <a class="brand" href="../../">
+      <img src="../../assets/icons/onesolve.png" width="36" height="36" alt="OneSolve Studio logo">
+      <span class="brand-name">OneSolve<span>Studio</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="../../rocksort/">RockSort</a>
+      <a href="../../seeora/">Seeora</a>
+      <a href="../../us-paycheck/">US Paycheck</a>
+      <a href="../../blog/">Blog</a>
+      <a href="../../jotlet/">Jotlet</a>
+      <a href="../../echora/">Echora</a>
+      <a href="../../media-kit/">Media Kit</a>
+      <a href="../../about/">About</a>
+      <a href="../../contact/">Contact</a>
+    </nav>
+  </header>
+
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../../">Home</a>
+    <span aria-hidden="true"> / </span>
+    <a href="../">Blog</a>
+    <span aria-hidden="true"> / </span>
+    <span aria-current="page">RockSort vs Motion</span>
+  </nav>
+
+  <main id="main">
+    <article class="article-shell">
+      <header class="article-header">
+        <p class="eyebrow">Comparison · December 31, 2026</p>
+        <h1>RockSort vs Motion: Who Decides What You Do Next?</h1>
+        <p class="lede">Both apps answer "what should I do now?". One answers with a scheduler that moves your day around; the other answers with six lines you wrote last night and a rule you can read in one sentence.</p>
+        <div class="article-meta">
+          <span>By OneSolve Studio</span>
+          <span>7 min read</span>
+          <span>Comparison / RockSort</span>
+        </div>
+      </header>
+
+      <figure class="article-cover">
+        <img src="../../assets/blog/rocksort-vs-motion.webp" width="1200" height="630" alt="An iPhone showing RockSort's six tasks beside a desktop calendar filled with scheduled blocks" fetchpriority="high" decoding="async">
+      </figure>
+
+      <div class="article-body">
+        <p>Motion (usemotion.com) is an AI calendar and task planner: you add a task with a deadline, a duration and a priority, and it finds a slot among your meetings, then rebuilds the plan when the calendar changes. RockSort does the opposite: it holds six tasks, refuses the seventh, and never moves anything without you.</p>
+        <p>Motion's prices below were read from its pricing page and from reviews that quote it during October–December 2026; Motion's page is the authority, and it changes. This article is written by the maker of RockSort.</p>
+
+        <nav class="toc" aria-label="Table of contents">
+          <h2>In this article</h2>
+          <ol>
+            <li><a href="#table">The comparison, row by row</a></li>
+            <li><a href="#motion">What Motion does better</a></li>
+            <li><a href="#opaque">The problem with an order you cannot read</a></li>
+            <li><a href="#cap">What a cap does instead</a></li>
+            <li><a href="#pick">Which problem do you have?</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="table">1. The Comparison, Row by Row</h2>
+        <div class="scroll-wrap">
+        <table class="compare">
+          <thead><tr><th scope="col"></th><th scope="col">RockSort</th><th scope="col">Motion</th></tr></thead>
+          <tbody>
+            <tr><td>Core idea</td><td>Six tasks a day, one fixed order, nothing else on the screen</td><td>An AI scheduler that places every task into free calendar time</td></tr>
+            <tr><td>Who puts tasks in order</td><td>You, via two scores per task; the formula does the rest</td><td>The scheduler, from deadlines, durations, priorities and calendar gaps</td></tr>
+            <tr><td>Daily limit</td><td>Six. The seventh is refused</td><td>No cap; the calendar absorbs the load or pushes it out</td></tr>
+            <tr><td>Calendar integration</td><td>None</td><td>The point of the product: Google, Outlook and iCloud calendars</td></tr>
+            <tr><td>Rescheduling</td><td>Manual, by you, on the day</td><td>Automatic when a meeting is added or a task overruns</td></tr>
+            <tr><td>What it also manages</td><td>Yearly six, monthly six, review counters, share card</td><td>Projects, docs, meetings, AI chat and writing, team capacity planning on the higher tier</td></tr>
+            <tr><td>Account and cloud</td><td>No account, on-device, export/import for backup</td><td>Online account and sync across web, desktop and mobile</td></tr>
+            <tr><td>Free tier</td><td>Daily six, sorting, history, share card, export/import, themes — no expiry</td><td>None. Free trial only, and signup asks for payment details</td></tr>
+            <tr><td>Price</td><td>$3.99/month, $29.99/year, or $69.99 once (7-day trial on the two subscriptions)</td><td>Individuals: Pro AI $29/month billed yearly ($348/year) or $49 monthly; Business AI $39 or $69. Teams: from $19 per seat/month annually</td></tr>
+          </tbody>
+        </table>
+        </div>
+
+        <h2 id="motion">2. What Motion Does Better</h2>
+        <ul>
+          <li><strong>It handles a calendar that other people control.</strong> If your week is eight meetings deep and someone keeps moving them, a scheduler is doing work you would otherwise do by hand every morning.</li>
+          <li><strong>It handles volume.</strong> Sixty tasks across four projects is not a six-line day; it is a scheduling problem, and a cap is the wrong tool.</li>
+          <li><strong>It consolidates.</strong> Tasks, projects, notes, meeting recaps and writing in one place, which is genuinely useful if you would otherwise run four tools.</li>
+          <li><strong>It never forgets to look at the calendar.</strong> RockSort does not know you have a dentist appointment at 10, so a plan of six can be wrong by 9:05. That is a real flaw, not a design nuance.</li>
+        </ul>
+
+        <h2 id="opaque">3. The Problem With an Order You Cannot Read</h2>
+        <p>A scheduler answers "what should I do now" with a computed placement. The computation is reasonable — deadline proximity, task duration, priority, free space — but it is not visible while you look at the block. Three consequences follow, and all three are about trust rather than accuracy.</p>
+        <ol>
+          <li><strong>You cannot argue with it, so you stop checking it.</strong> A plan you cannot audit either gets obeyed blindly or ignored. Both outcomes remove the decision from you, which is fine only if the schedule is right.</li>
+          <li><strong>It optimises the calendar, not the day.</strong> A scheduler's success measure is that everything fits. A person's measure is that the important thing got done. Those agree often enough to be seductive, and diverge exactly on the days that matter.</li>
+          <li><strong>Volume stays invisible.</strong> When the plan can absorb anything, nothing forces the question "should this be done at all this week?". A cap asks that question eleven times a day by refusing entry.</li>
+        </ol>
+        <p>None of this makes Motion wrong; it makes it a different tool. Auto-scheduling is a good answer to "my calendar is the bottleneck". It is a poor answer to "I cannot tell what matters", because a machine cannot supply a judgement it does not have.</p>
+
+        <h2 id="cap">4. What a Cap Does Instead</h2>
+        <ul>
+          <li><strong>Six, then a refusal.</strong> Adding a seventh task returns one line: today's six are full — finish or remove one, or come back tomorrow. There is no overflow list for the scheduler to absorb, so the decision cannot be postponed.</li>
+          <li><strong>Order from two scores you set.</strong> Importance counts 0.6, urgency 0.4. You are not arranging; you are stating a judgement, and the same boring rule runs every day whether you slept or not.</li>
+          <li><strong>Tomorrow written tonight.</strong> The plan screen stays closed until the evening, which encodes the original <a href="../ivy-lee-method/">Ivy Lee routine</a>: write six, rank them, start at the top.</li>
+          <li><strong>No rescheduling, on purpose.</strong> If the day collapses, the list does not quietly rebuild itself into a version of the day that fits. You see six items, some untouched, and decide what that means. That discomfort is the feedback loop.</li>
+        </ul>
+        <div class="callout">
+          <p><strong>A practical split:</strong> let the scheduler own the calendar (when things happen), and let a six-line list own the judgement (which things deserve to happen). Using one tool to do both is how people end up busy, on time, and unsure what moved.</p>
+        </div>
+
+        <h2 id="pick">5. Which Problem Do You Have?</h2>
+        <p><strong>Choose Motion if:</strong> your day is meeting-heavy, your tasks have real durations, other people move your calendar, you work in a team, and you are comfortable paying a subscription that is several times the price of a small planner.</p>
+        <p><strong>Choose RockSort if:</strong> your calendar is manageable but your list is not; you want the daily decision made once, in the evening, by you; you do not want an account; and you would rather have a $69.99 lifetime purchase than another monthly charge.</p>
+        <p><strong>Both, if you must:</strong> six items a day scored in RockSort, then placed into the calendar by whatever scheduler you use. Two minutes of judgement, then automation for the geometry of the day.</p>
+
+        <section class="article-cta" id="rocksort-cta">
+          <h2>Decide once, in the evening</h2>
+          <p>RockSort keeps the daily six free forever. Pro adds the year, the month, tomorrow's plan and the evening note: $3.99 a month with a 7-day trial, $29.99 a year, or $69.99 once.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://apps.apple.com/us/app/id6813386783" target="_blank" rel="noopener noreferrer">Download on the App Store</a>
+            <a class="btn btn-ghost" href="../../rocksort/">View RockSort details</a>
+          </div>
+          <p class="fineprint">Prices, currency and free-trial eligibility are shown by Apple at checkout and vary by region; purchases are processed by Apple. RockSort is a planning tool, not a productivity guarantee.</p>
+        </section>
+
+        <h2 id="faq">Frequently Asked Questions</h2>
+        <dl class="faq-list">
+          <dt>Does RockSort schedule tasks into a calendar?</dt>
+          <dd>No. RockSort has no calendar integration and does no automatic scheduling. It holds six tasks for the day in a fixed order and shows one reminder time per task if you set one.</dd>
+
+          <dt>How much does Motion cost?</dt>
+          <dd>As reported from Motion's pricing page in late 2026: individuals pay $29 per month billed yearly ($348 per year) or $49 billed monthly for Pro AI, and $39 or $69 for Business AI. Team seats start at $19 per seat per month on annual billing. Motion lists no free plan, only a trial; confirm current prices on usemotion.com.</dd>
+
+          <dt>Is a fixed rule worse than AI priority?</dt>
+          <dd>It is less clever and more predictable. A fixed rule cannot read a deadline or a meeting, but it also cannot silently change its mind, and its weights fit in one sentence. For a daily list, predictability usually matters more than sophistication.</dd>
+
+          <dt>Can RockSort reschedule my day when a meeting appears?</dt>
+          <dd>No. Nothing moves unless you move it. If the day changes, you edit the six or accept that fewer will be finished, and the Review tab records which ones were important, so the miss is visible rather than absorbed.</dd>
+
+          <dt>Which app is better for a large project?</dt>
+          <dd>Motion, or any project tool. RockSort deliberately has no projects, sub-tasks or dependencies; it is a daily list, and a large project needs a container plus a schedule before it needs a cap.</dd>
+
+        </dl>
+
+        <section class="sources" aria-labelledby="sources-title">
+          <h2 id="sources-title">Sources</h2>
+          <ul>
+            <li><a href="https://www.usemotion.com/pricing" target="_blank" rel="noopener noreferrer">Motion pricing — Pro AI and Business AI, individual and team rates</a></li>
+            <li><a href="https://vyneron.com/en/blog/motion-pricing-2026" target="_blank" rel="noopener noreferrer">Motion pricing review, prices checked 10 November 2026 (third-party, used only for cross-checking)</a></li>
+            <li><a href="https://apps.apple.com/us/app/id6813386783" target="_blank" rel="noopener noreferrer">App Store listing: RockSort — Ivy Lee 6 Things (version 2.0)</a></li>
+            <li><a href="https://getonesolve.com/blog/ivy-lee-method/" target="_blank" rel="noopener noreferrer">The Ivy Lee Method: the five steps and why a cap works</a></li>
+          </ul>
+          <p class="fineprint">Motion's prices and features were checked in late 2026 and are quoted from its pricing page and independent reviews of that page; verify on usemotion.com before buying. Written by the maker of RockSort.</p>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-foot">
+    <div class="foot-brand">
+      <a class="brand" href="../../">
+        <img src="../../assets/icons/onesolve.png" width="40" height="40" alt="OneSolve Studio logo">
+        <span class="brand-name">OneSolve<span>Studio</span></span>
+      </a>
+      <p>One app, one problem. Local-first iOS apps with no ads, no accounts and no tracking.</p>
+      <p class="press-line">For press &amp; partnerships: <a href="mailto:hello@getonesolve.com">hello@getonesolve.com</a></p>
+    </div>
+    <nav aria-label="Products">
+      <h2 class="foot-title">Products</h2>
+      <ul>
+        <li><a href="../../rocksort/">RockSort</a></li>
+        <li><a href="../../seeora/">Seeora</a></li>
+        <li><a href="../../us-paycheck/">US Paycheck</a></li>
+        <li><a href="../../jotlet/">Jotlet</a></li>
+        <li><a href="../../echora/">Echora</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Company">
+      <h2 class="foot-title">Company</h2>
+      <ul><li><a href="../../blog/">Blog</a></li>
+        <li><a href="../../about/">About</a></li>
+        <li><a href="../../contact/">Contact</a></li>
+        <li><a href="../../media-kit/">Media Kit</a></li>
+        <li><a href="../../press/">Press &amp; Fact Sheet</a></li>
+        <li><a href="../../trust/">Trust &amp; Data</a></li><li><a href="../../privacy-policy/">Privacy Policy</a></li>
+        <li><a href="../../support/">Support &amp; FAQ</a></li>
+        <li><a href="../../terms/">Terms of Use</a></li>
+      </ul>
+    </nav>
+    <p class="foot-copy">© 2026 OneSolve Studio. All product names and screenshots are the property of OneSolve Studio.</p>
+  </footer>
+</body>
+</html>
