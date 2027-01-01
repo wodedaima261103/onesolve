@@ -42,14 +42,14 @@
     <p class="eyebrow">Privacy</p>
     <h1>Privacy Policy — OneSolve Studio</h1>
     <p class="lede">The short version: our apps are local-first, need no account, and do not include ad or analytics SDKs.</p>
-    <p class="fineprint">Last updated: 2026-11-04</p>
+    <p class="fineprint">Last updated: 2026-12-31</p>
   </div></section>
   <section class="section prose" aria-labelledby="common-title">
     <h2 id="common-title">Common principles</h2>
     <p>OneSolve Studio builds iOS apps that keep working data on the device. We do not operate a user account system or a content server for RockSort, Seeora, US Paycheck, Jotlet or Echora.</p>
     <ul class="checklist">
       <li><strong>Local storage.</strong> Tasks, habits, paycheck inputs, notes and memories are stored in the app's local container on your iPhone.</li>
-      <li><strong>No analytics or ads.</strong> The apps do not embed advertising networks or third-party analytics SDKs.</li>
+      <li><strong>No analytics or ads.</strong> The apps do not embed advertising networks or third-party analytics SDKs. RockSort uses an attribution SDK (InfluTo) solely to measure which campaign led to an install or purchase; details are in the RockSort section below.</li>
       <li><strong>Apple purchases.</strong> In-app purchases are processed by Apple. We do not receive your payment card or billing details.</li>
       <li><strong>RevenueCat.</strong> RockSort, Seeora, Jotlet and Echora use RevenueCat to validate purchase status anonymously. RevenueCat receives an app-generated anonymous user ID and purchase/receipt status, not your name, email or app content. US Paycheck validates purchases locally with StoreKit and does not use RevenueCat.</li>
       <li><strong>iCloud.</strong> Only Echora offers an optional iCloud backup. When enabled, the backup is written to your own private iCloud container; the developer cannot read it. All other apps do not upload content to iCloud.</li>
@@ -74,7 +74,7 @@
   <section class="section prose" aria-labelledby="apps-title">
     <h2 id="apps-title">Per-app details</h2>
     <h2 id="rocksort">RockSort</h2>
-<ul class="checklist"><li>No account, no login, no email required.</li><li>No ads, no analytics SDKs, no cloud sync.</li><li>All tasks live in local storage on your iPhone; deleting the app removes them.</li></ul>
+<ul class="checklist"><li>No account, no login, no email required.</li><li>No ads, no analytics SDKs, no cloud sync. No third-party crash-reporting or usage-analytics SDK is included.</li><li>All tasks live in local storage on your iPhone; deleting the app removes them.</li><li><strong>Install and purchase attribution (InfluTo).</strong> To measure the effectiveness of our promotional campaigns, RockSort includes the attribution SDK provided by <a href="https://influ.to" target="_blank" rel="noopener">InfluTo</a>. It reports a randomly generated per-install identifier (not your Apple ID and not the advertising identifier), device model, operating-system version, screen resolution, time zone and language, so that an install can be attributed to the campaign that led you to us. Purchase events are forwarded to InfluTo by RevenueCat through a server-to-server webhook for the same attribution purpose. InfluTo does not receive your task content, name, email address or contact details. RockSort does not access the advertising identifier (IDFA), does not use App Tracking Transparency, and does not create device fingerprints.</li><li><strong>Purchase validation (RevenueCat).</strong> RockSort uses RevenueCat to validate Pro purchase status anonymously, as described under Common principles. Billing is handled by Apple; we do not receive your payment card details.</li></ul>
 <p><a href="../rocksort/">Open the RockSort landing page</a></p><h2 id="seeora">Seeora</h2>
 <ul class="checklist"><li>No account, no login, no ads and no analytics.</li><li>Habit history is stored locally on your iPhone.</li><li>Deleting the app removes the local database.</li></ul>
 <p><a href="../seeora/">Open the Seeora landing page</a></p><h2 id="us-paycheck">US Paycheck</h2>
